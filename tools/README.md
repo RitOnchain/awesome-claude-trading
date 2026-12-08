@@ -1,5 +1,7 @@
 # 🧰 Open-source libraries for quant trading
 
+> [English](README.md) · [简体中文](README.zh-CN.md)
+
 A curated, opinionated list. Each entry gets one line on **when you'd use it**. ⭐ = good starting point. Before depending on a project, check its last commit date on GitHub; many trading libraries go quiet.
 
 **Jump to:** [Backtesting](#backtesting--research-frameworks) · [Live trading & bots](#live-trading-engines--bots) · [Crypto](#crypto) · [Indicators](#indicators--technical-analysis) · [Performance & risk](#performance-risk--portfolio-analytics) · [Portfolio optimisation](#portfolio-optimisation) · [Pricing & derivatives](#pricing--derivatives) · [Data](#data-access) · [ML & AI](#machine-learning--ai) · [Time series](#time-series--statistics) · [Storage & compute](#storage--compute) · [Visualisation](#visualisation) · [AI agents](#ai-trading-agents)

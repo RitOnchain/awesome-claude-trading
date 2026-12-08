@@ -1,5 +1,7 @@
 # 🗺️ The Learning Map
 
+> [English](README.md) · [简体中文](README.zh-CN.md)
+
 Seven stages from zero to running a strategy safely. Each stage lists **what to learn**, **where to learn it** (this repo + the free 3D lessons on [hft.md](https://hft.md)), **a Claude prompt to learn faster**, and a **checkpoint** so you know when to move on.
 
 > [!TIP]

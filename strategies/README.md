@@ -1,5 +1,7 @@
 # 📈 Strategy library
 
+> [English](README.md) · [简体中文](README.zh-CN.md)
+
 **44 strategies** from published research, each rewritten in plain English with rules, data needs, failure modes, the original paper, the maths on [hft.md](https://hft.md), Claude Code tools on [quants.md](https://quants.md) and one-click **Ask Claude** prompts. **14** come with runnable Python in [`code/`](../code/README.md).
 
 > [!IMPORTANT]
