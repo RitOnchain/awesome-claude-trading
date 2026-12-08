@@ -2,6 +2,8 @@
 
 # 🤖 Machine learning for traders (without fooling yourself)
 
+> [English](machine-learning.md) · [简体中文](machine-learning.zh-CN.md)
+
 ML is powerful and dangerous in finance: markets are noisy, data is limited, and the future doesn't look like the past. The skill isn't fancy models, it's **validation**.
 
 ---

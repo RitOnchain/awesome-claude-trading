@@ -1,5 +1,7 @@
 # 📖 Glossary
 
+> [English](glossary.md) · [简体中文](glossary.zh-CN.md)
+
 Plain-English definitions. 📘 links open the interactive formula on [hft.md](https://hft.md/formulas/).
 
 **Jump to:** [A–C](#ac) · [D–G](#dg) · [H–L](#hl) · [M–O](#mo) · [P–R](#pr) · [S–T](#st) · [U–Z](#uz)
