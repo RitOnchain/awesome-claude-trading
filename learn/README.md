@@ -1,5 +1,7 @@
 # 📚 Learning resources
 
+> [English](README.md) · [简体中文](README.zh-CN.md)
+
 | Page | What's inside |
 |---|---|
 | [📖 Books](books.md) | A reading path from beginner to professional |
