@@ -1,5 +1,7 @@
 # 🤖 Claude for trading
 
+> [English](README.md) · [简体中文](README.zh-CN.md)
+
 How to use Claude (chat) and Claude Code (agentic coding) as your **tutor**, **research assistant**, **quant developer** and **skeptical risk manager**, safely.
 
 | Page | What's inside |
