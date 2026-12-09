@@ -11,9 +11,9 @@
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://github.com/RitOnchain/awesome-claude-trading)
 [![Stars](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&logo=github&color=D97757)](https://github.com/RitOnchain/awesome-claude-trading/stargazers)
-[![Strategies](https://img.shields.io/badge/strategies-44-D97757?style=flat-square)](strategies/README.md)
-[![Backtests](https://img.shields.io/badge/runnable_backtests-13-D97757?style=flat-square&logo=python&logoColor=white)](code/README.md)
-[![Prompts](https://img.shields.io/badge/Claude_prompts-100-D97757?style=flat-square&logo=claude&logoColor=white)](claude/prompts.md)
+[![Strategies](https://img.shields.io/badge/strategies-44-D97757?style=flat-square)](strategies/README.zh-CN.md)
+[![Backtests](https://img.shields.io/badge/runnable_backtests-13-D97757?style=flat-square&logo=python&logoColor=white)](code/README.zh-CN.md)
+[![Prompts](https://img.shields.io/badge/Claude_prompts-100-D97757?style=flat-square&logo=claude&logoColor=white)](claude/prompts.zh-CN.md)
 [![License](https://img.shields.io/badge/license-MIT_%2B_CC_BY_4.0-1F1E1D?style=flat-square)](LICENSE)
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain)
