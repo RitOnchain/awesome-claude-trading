@@ -2,6 +2,8 @@
 
 # Optimal execution (VWAP / implementation shortfall)
 
+> [English](optimal-execution.md) · [简体中文](optimal-execution.zh-CN.md)
+
 > **How to buy a big position without moving the price against yourself.**
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fmarket-microstructure%2Foptimal-execution.md%20and%20teach%20me%20the%20%22Optimal%20execution%20%28VWAP%20%2F%20implementation%20shortfall%29%22%20trading%20strategy%20like%20I%27m%20a%20smart%2015-year-old.%20Use%20one%20concrete%20numeric%20example%2C%20explain%20why%20it%20might%20work%20and%20how%20it%20fails%2C%20then%20quiz%20me%20with%203%20questions%20one%20at%20a%20time%20and%20wait%20for%20my%20answers.)

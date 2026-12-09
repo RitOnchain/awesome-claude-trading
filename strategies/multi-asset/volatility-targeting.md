@@ -2,6 +2,8 @@
 
 # Volatility-managed portfolios
 
+> [English](volatility-targeting.md) · [简体中文](volatility-targeting.zh-CN.md)
+
 > **Take less risk when markets are wild, more when they're calm.**
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Read%20https%3A%2F%2Fgithub.com%2FRitOnchain%2Fawesome-claude-trading%2Fblob%2Fmain%2Fstrategies%2Fmulti-asset%2Fvolatility-targeting.md%20and%20teach%20me%20the%20%22Volatility-managed%20portfolios%22%20trading%20strategy%20like%20I%27m%20a%20smart%2015-year-old.%20Use%20one%20concrete%20numeric%20example%2C%20explain%20why%20it%20might%20work%20and%20how%20it%20fails%2C%20then%20quiz%20me%20with%203%20questions%20one%20at%20a%20time%20and%20wait%20for%20my%20answers.)
