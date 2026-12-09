@@ -2,6 +2,8 @@
 
 # 🎲 Probability for traders
 
+> [English](probability.md) · [简体中文](probability.zh-CN.md)
+
 Trading is making repeated bets under uncertainty. Probability is the language of that.
 
 ---

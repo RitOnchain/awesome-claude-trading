@@ -2,6 +2,8 @@
 
 # ⏱️ Time series for traders
 
+> [English](time-series.md) · [简体中文](time-series.zh-CN.md)
+
 Prices are a sequence in time, and almost every quant concept is about how today relates to yesterday.
 
 ---

@@ -1,5 +1,7 @@
 # 🧯 Backtesting without lying to yourself
 
+> [English](README.md) · [简体中文](README.zh-CN.md)
+
 A backtest is a simulation of what *would* have happened. It is the most useful and the most dangerous tool in quant trading: useful because it's fast and cheap, dangerous because it's very easy to build one that looks amazing and means nothing.
 
 | Page | What you'll learn |

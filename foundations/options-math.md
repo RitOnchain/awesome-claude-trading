@@ -2,6 +2,8 @@
 
 # 🎢 Options maths for traders
 
+> [English](options-math.md) · [简体中文](options-math.zh-CN.md)
+
 Options let you trade volatility, not just direction. You need a handful of ideas, not the full stochastic calculus.
 
 ---

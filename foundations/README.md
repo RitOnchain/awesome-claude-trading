@@ -1,5 +1,7 @@
 # 🧮 Foundations
 
+> [English](README.md) · [简体中文](README.zh-CN.md)
+
 The maths behind every strategy in this repo, explained for traders, not mathematicians. Each page gives you the **intuition**, the **one formula that matters**, **why a trader cares**, a link to the **interactive 3D version on [hft.md](https://hft.md)**, and an **Ask Claude** button to drill it.
 
 | Page | Covers | Interactive |

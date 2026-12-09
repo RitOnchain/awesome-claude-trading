@@ -2,6 +2,8 @@
 
 # 📊 Statistics for traders
 
+> [English](statistics.md) · [简体中文](statistics.zh-CN.md)
+
 Statistics tells you whether your edge is real or luck, and how much data you need to know.
 
 ---

@@ -2,6 +2,8 @@
 
 # 🪙 Crypto
 
+> [English](README.md) · [简体中文](README.zh-CN.md)
+
 Trend, factors and funding in digital assets.
 
 | Strategy | In one line | Level | Code |

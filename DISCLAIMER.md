@@ -1,5 +1,7 @@
 # ⚖️ Disclaimer
 
+> [English](DISCLAIMER.md) · [简体中文](DISCLAIMER.zh-CN.md)
+
 Everything in this repository is for **education and research only**.
 
 - **Not financial advice.** Nothing here is a recommendation to buy, sell or hold any security, cryptocurrency or other instrument. The authors are not your financial advisers.

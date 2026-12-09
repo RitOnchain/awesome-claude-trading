@@ -1,5 +1,7 @@
 # 🛡️ Risk & position sizing
 
+> [English](README.md) · [简体中文](README.zh-CN.md)
+
 > “The first rule is to survive.” Returns compound only if you're still in the game.
 
 | Page | What you'll learn |

@@ -1,5 +1,7 @@
 # 🎯 Quant interview prep
 
+> [English](README.md) · [简体中文](README.zh-CN.md)
+
 Trading firms (Jane Street, Citadel, Optiver, SIG, HRT, Two Sigma, Five Rings, Akuna, Virtu…) test the same core skills: **probability under pressure, expected value, mental maths, market-making intuition, and clear thinking out loud.**
 
 ## The roadmap

@@ -2,6 +2,8 @@
 
 # 💱 Currencies
 
+> [English](README.md) · [简体中文](README.zh-CN.md)
+
 Carry, momentum and value in FX.
 
 | Strategy | In one line | Level | Code |

@@ -2,6 +2,8 @@
 
 # 📏 Metrics that matter
 
+> [English](metrics.md) · [简体中文](metrics.zh-CN.md)
+
 | Metric | Formula / meaning | Good to know | Learn |
 |---|---|---|---|
 | **CAGR** | (final / start)^(1/years) − 1 | Ignores risk. Never use alone | [Compound growth](https://hft.md/formulas/mental-math/compound-growth/) |

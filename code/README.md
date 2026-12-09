@@ -1,5 +1,7 @@
 # 🧪 Runnable code
 
+> [English](README.md) · [简体中文](README.zh-CN.md)
+
 13 small, readable Python backtests sharing one honest engine, [`qtlib.py`](qtlib.py). Every script:
 
 - ✅ trades on the **next bar** after a signal (no look-ahead)

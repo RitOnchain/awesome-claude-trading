@@ -2,6 +2,8 @@
 
 # 📊 Equities
 
+> [English](README.md) · [简体中文](README.zh-CN.md)
+
 Stock-selection and stock-market strategies.
 
 | Strategy | In one line | Level | Code |

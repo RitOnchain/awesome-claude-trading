@@ -2,6 +2,8 @@
 
 # ✅ Backtest pre-flight checklist
 
+> [English](checklist.md) · [简体中文](checklist.zh-CN.md)
+
 Copy this into your project and tick it honestly before you believe a result.
 
 ### Hypothesis

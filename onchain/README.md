@@ -1,5 +1,7 @@
 # 🪙 On-chain & crypto quant
 
+> [English](README.md) · [简体中文](README.zh-CN.md)
+
 Crypto markets run 24/7, publish their order books and transactions openly, and have instruments that don't exist elsewhere (perpetual swaps, AMMs, on-chain prediction markets). That makes them the best playground for a new quant, and the easiest place to blow up.
 
 | Page | What's inside |

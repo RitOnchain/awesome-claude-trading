@@ -1,5 +1,7 @@
 # CLAUDE.md: trading research project template
 
+> [English](CLAUDE.md) · [简体中文](CLAUDE.zh-CN.md)
+
 <!--
 Copy this file into the root of your own strategy-research project and edit the brackets.
 Template from awesome-claude-trading by @RitOnchain: https://github.com/RitOnchain/awesome-claude-trading

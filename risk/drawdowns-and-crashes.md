@@ -2,6 +2,8 @@
 
 # 📉 Drawdowns & crashes
 
+> [English](drawdowns-and-crashes.md) · [简体中文](drawdowns-and-crashes.zh-CN.md)
+
 ## The asymmetry of losses
 
 | Loss | Gain needed to recover |

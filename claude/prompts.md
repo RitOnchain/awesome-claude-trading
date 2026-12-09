@@ -2,6 +2,8 @@
 
 # 💬 100 copy-paste prompts for trading with Claude
 
+> [English](prompts.md) · [简体中文](prompts.zh-CN.md)
+
 Click **▶ Ask** to open the prompt in Claude, ready to send. Prompts that say *“I'll paste…”* wait for your input. Want 1,500+ more? hft.md collects **[every AI trading prompt and skill on GitHub](https://hft.md/prompts/)**, and **[The Claude Quant Playbook](https://hft.md/claude-quant/)** has 150 tested ones.
 
 > [!TIP]

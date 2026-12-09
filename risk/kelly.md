@@ -2,6 +2,8 @@
 
 # 🎯 The Kelly criterion
 
+> [English](kelly.md) · [简体中文](kelly.zh-CN.md)
+
 How much of your bankroll should you bet when you have an edge? Too little and you grow slowly; too much and you go broke even with an edge. Kelly is the size that maximises long-run growth.
 
 ## The formula

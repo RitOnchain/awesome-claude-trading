@@ -2,6 +2,8 @@
 
 # 💸 Free alternatives to expensive tools
 
+> [English](free-alternatives.md) · [简体中文](free-alternatives.zh-CN.md)
+
 You don't need a $25k/year terminal to learn quant trading. hft.md maintains large, regularly updated lists of free options. Here's what each covers:
 
 | Instead of… | Free list | What's inside |

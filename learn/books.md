@@ -2,6 +2,8 @@
 
 # 📖 Books: a reading path
 
+> [English](books.md) · [简体中文](books.zh-CN.md)
+
 Don't read them all. Pick one per stage, finish it, apply it. The **[hft.md Quant shelf](https://hft.md/quant-books/)** has 216 maths and quant books on an interactive reading map, and **[hft.md/books/llms](https://hft.md/books/llms/)** lets you hand the whole shelf to Claude in one link.
 
 ## 🌱 Stage 1: First steps
