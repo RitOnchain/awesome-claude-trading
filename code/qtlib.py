@@ -98,15 +98,23 @@ def backtest(prices: pd.DataFrame, weights: pd.DataFrame, cost_bps: float = 10.0
 
 
 # --------------------------------------------------------------------------- stats
+def periods_per_year(index: pd.Index) -> int:
+    """365 for markets that trade every day (crypto), else 252. Saturdays give it away."""
+    if isinstance(index, pd.DatetimeIndex) and (index.day_of_week == 5).mean() > 0.1:
+        return 365
+    return TRADING_DAYS
+
+
 def stats(rets: pd.Series) -> dict:
     rets = rets.dropna()
     if len(rets) < 20:
         return {}
     equity = (1 + rets).cumprod()
-    years = len(rets) / TRADING_DAYS
+    per_year = periods_per_year(rets.index)
+    years = len(rets) / per_year
     cagr = equity.iloc[-1] ** (1 / years) - 1 if equity.iloc[-1] > 0 else -1.0
-    vol = rets.std() * math.sqrt(TRADING_DAYS)
-    sharpe = rets.mean() / rets.std() * math.sqrt(TRADING_DAYS) if rets.std() > 0 else 0.0
+    vol = rets.std() * math.sqrt(per_year)
+    sharpe = rets.mean() / rets.std() * math.sqrt(per_year) if rets.std() > 0 else 0.0
     dd = equity / equity.cummax() - 1
     t_stat = sharpe * math.sqrt(years)
     return {
@@ -134,7 +142,7 @@ def report(result: pd.DataFrame, name: str = "strategy", benchmark: pd.Series | 
         rows["benchmark (full)"] = stats(b)
         rows[f"benchmark (last {int(holdout*100)}%)"] = stats(b.loc[split:])
     table = pd.DataFrame(rows).T
-    avg_turn = result["turnover"].mean() * TRADING_DAYS
+    avg_turn = result["turnover"].mean() * periods_per_year(result.index)
     pd.set_option("display.width", 160)
     print("\n" + "=" * 78)
     print(f" {name}   |   avg annual turnover: {avg_turn:.1f}x   |   hold-out starts {split.date()}")
