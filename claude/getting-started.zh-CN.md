@@ -1,4 +1,4 @@
-<sub>[Claude 交易](README.md) · [English](getting-started.md)</sub>
+<sub>[Claude 交易](README.zh-CN.md) · [English](getting-started.md)</sub>
 
 # 🚀 用 Claude 做交易：入门
 
@@ -31,7 +31,7 @@ pip install -r code/requirements.txt
 claude
 ```
 
-然后输入 `/learn`。Claude 会读取 [CLAUDE.md](../CLAUDE.md)，其中要求它充当你的导师并遵守诚实回测规则。
+然后输入 `/learn`。Claude 会读取 [CLAUDE.md](../CLAUDE.zh-CN.md)，其中要求它充当你的导师并遵守诚实回测规则。
 
 或者跳过安装、直接用云端：
 
@@ -40,14 +40,14 @@ claude
 ## 第 4 步：开启你自己的研究项目
 
 1. 为你的策略研究新建一个文件夹。
-2. 把 **[CLAUDE.md 模板](templates/CLAUDE.md)** 复制进去。它设定了 Claude 要遵守的研究规则（无前视、计入成本、留出集、只做模拟盘）。
+2. 把 **[CLAUDE.md 模板](templates/CLAUDE.zh-CN.md)** 复制进去。它设定了 Claude 要遵守的研究规则（无前视、计入成本、留出集、只做模拟盘）。
 3. 复制 `code/qtlib.py` 进去，或让 Claude 构建你自己的引擎。
-4. 在连接任何券商**之前**加上护栏：[guardrails](guardrails.md)。
-5. 加入数据工具：[MCP 服务器、技能与代理](mcp-skills-agents.md)。
+4. 在连接任何券商**之前**加上护栏：[guardrails](guardrails.zh-CN.md)。
+5. 加入数据工具：[MCP 服务器、技能与代理](mcp-skills-agents.zh-CN.md)。
 
 ## 第 5 步：使用工作流
 
-遵循[研究工作流](workflows.md)：想法 → 规格 → 回测 → walk-forward → 怀疑者审查 → 模拟盘。
+遵循[研究工作流](workflows.zh-CN.md)：想法 → 规格 → 回测 → walk-forward → 怀疑者审查 → 模拟盘。
 
 ## 效果显著的技巧
 
@@ -65,7 +65,7 @@ claude
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 Claude 交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 Claude 交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

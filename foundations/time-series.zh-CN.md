@@ -1,4 +1,4 @@
-<sub>[基础](README.md) · [English](time-series.md) | [简体中文](time-series.zh-CN.md)</sub>
+<sub>[基础](README.zh-CN.md) · [English](time-series.md) | [简体中文](time-series.zh-CN.md)</sub>
 
 # ⏱️ 面向交易者的时间序列
 
@@ -25,8 +25,8 @@
 
 自相关 = 一个序列与其自身过去的相关系数。
 
-- 某个时间尺度上**正**自相关 → 趋势持续 → [动量](../strategies/multi-asset/time-series-momentum.md)
-- **负**自相关 → 走势反转 → [反转](../strategies/equities/short-term-reversal.md)、[配对](../strategies/equities/pairs-trading.md)
+- 某个时间尺度上**正**自相关 → 趋势持续 → [动量](../strategies/multi-asset/time-series-momentum.zh-CN.md)
+- **负**自相关 → 走势反转 → [反转](../strategies/equities/short-term-reversal.zh-CN.md)、[配对](../strategies/equities/pairs-trading.zh-CN.md)
 
 📘 [自相关](https://hft.md/formulas/time-series/autocorrelation/) · [AR(1)](https://hft.md/formulas/time-series/ar1/)
 
@@ -40,7 +40,7 @@
 
 ## 波动率聚集
 
-平静的时期之后还是平静，狂野之后还是狂野。这就是为什么近期的波动率能预测近期的未来波动率，也是[波动率目标](../strategies/multi-asset/volatility-targeting.md)和大多数仓位管理的基础。
+平静的时期之后还是平静，狂野之后还是狂野。这就是为什么近期的波动率能预测近期的未来波动率，也是[波动率目标](../strategies/multi-asset/volatility-targeting.zh-CN.md)和大多数仓位管理的基础。
 
 - **EWMA 波动率：** σ²ₜ = λ·σ²ₜ₋₁ + (1 − λ)·r²ₜ₋₁（RiskMetrics 用 λ = 0.94）
 - **GARCH(1,1)：** 增加一个长期平均波动率，估计值会向其回归
@@ -65,7 +65,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

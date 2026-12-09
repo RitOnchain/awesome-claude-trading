@@ -1,4 +1,4 @@
-<sub>[Claude 交易](README.md) · [English](workflows.md)</sub>
+<sub>[Claude 交易](README.zh-CN.md) · [English](workflows.md)</sub>
 
 # 🔁 用 Claude 做研究的工作流
 
@@ -64,7 +64,7 @@ flowchart LR
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Design%20a%20paper-trading%20setup%20for%20my%20daily-rebalanced%20strategy%20using%20a%20broker%27s%20paper%20account%20API%20%28e.g.%20Alpaca%29.%20Include%3A%20a%20daily%20scheduler%2C%20computing%20target%20weights%2C%20diffing%20against%20current%20positions%2C%20idempotent%20order%20submission%2C%20a%20daily-loss%20kill%20switch%2C%20logging%20every%20order%20and%20fill%20to%20a%20CSV%2C%20and%20an%20end-of-day%20report.%20Give%20me%20the%20Python%20skeleton%20with%20clear%20TODOs%20and%20explain%20the%20failure%20modes.)
 
-🧰 [paper-trading-runbook 技能](https://quants.md/skills/paper-trading-runbook/) · [Alpaca 工具](https://quants.md/brokers/alpaca/) · [Safe-start stack](https://quants.md/collections/#safe-start) · 先读 [护栏](guardrails.md)
+🧰 [paper-trading-runbook 技能](https://quants.md/skills/paper-trading-runbook/) · [Alpaca 工具](https://quants.md/brokers/alpaca/) · [Safe-start stack](https://quants.md/collections/#safe-start) · 先读 [护栏](guardrails.zh-CN.md)
 
 ## 7. 复盘与日志
 
@@ -88,7 +88,7 @@ flowchart LR
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 Claude 交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 Claude 交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

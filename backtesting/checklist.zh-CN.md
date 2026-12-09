@@ -1,4 +1,4 @@
-<sub>[回测](README.md) · [English](checklist.md)</sub>
+<sub>[回测](README.zh-CN.md) · [English](checklist.md)</sub>
 
 # ✅ 回测上线前检查清单
 
@@ -36,8 +36,8 @@
 
 ### 模拟盘之前
 - [ ] 写好的熔断规则（最大回撤、最大单日亏损、什么证明我错了）
-- [ ] 已确定仓位规则（[仓位指南](../risk/position-sizing.md)）
-- [ ] 如果 Claude 能接触券商，已装好护栏（[guardrails](../claude/guardrails.md)）
+- [ ] 已确定仓位规则（[仓位指南](../risk/position-sizing.zh-CN.md)）
+- [ ] 如果 Claude 能接触券商，已装好护栏（[guardrails](../claude/guardrails.zh-CN.md)）
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=Read%20backtesting%2Fchecklist.md.%20Then%20audit%20code%2Fstrategies%2Fmomentum_cross_sectional.py%20against%20every%20item%20in%20the%20checklist%2C%20mark%20each%20as%20pass%20%2F%20fail%20%2F%20not%20applicable%20with%20a%20one-line%20reason%2C%20and%20propose%20concrete%20code%20changes%20for%20every%20fail.&repo=RitOnchain%2Fawesome-claude-trading)
 
@@ -49,7 +49,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 Claude 交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 Claude 交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

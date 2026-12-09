@@ -1,4 +1,4 @@
-<sub>[回测](README.md) · [English](metrics.md)</sub>
+<sub>[回测](README.zh-CN.md) · [English](metrics.md)</sub>
 
 # 📏 真正重要的指标
 
@@ -20,7 +20,7 @@
 
 ## 如何读结果表
 
-[`code/`](../code/README.md) 里的脚本会打印这样一张表（数字仅作示例）：
+[`code/`](../code/README.zh-CN.md) 里的脚本会打印这样一张表（数字仅作示例）：
 
 ```
                                  years  CAGR %  Vol %  Sharpe  t-stat  MaxDD %  Hit rate %
@@ -47,7 +47,7 @@ benchmark (full)                  20.7    6.10  18.90    0.40    1.82   -55.20  
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 Claude 交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 Claude 交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

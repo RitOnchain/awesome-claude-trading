@@ -1,4 +1,4 @@
-<sub>[风险管理](README.md) · [English](position-sizing.md)</sub>
+<sub>[风险管理](README.zh-CN.md) · [English](position-sizing.md)</sub>
 
 # 📐 仓位管理
 
@@ -20,7 +20,7 @@
 
 > **权重 = 目标波动率 ÷ 资产波动率**
 
-例：每个头寸目标年化波动 10%。债券波动 6% → 权重 1.67（需要杠杆）或封顶为 1；比特币波动 60% → 权重 0.17。[时间序列动量](../strategies/multi-asset/time-series-momentum.md)和[风险平价](../strategies/multi-asset/risk-parity.md)就是这样定仓位的。
+例：每个头寸目标年化波动 10%。债券波动 6% → 权重 1.67（需要杠杆）或封顶为 1；比特币波动 60% → 权重 0.17。[时间序列动量](../strategies/multi-asset/time-series-momentum.zh-CN.md)和[风险平价](../strategies/multi-asset/risk-parity.zh-CN.md)就是这样定仓位的。
 
 📘 [EWMA 波动率](https://hft.md/formulas/time-series/ewma-volatility/) · [波动率缩放](https://hft.md/formulas/time-series/volatility-scaling/)
 
@@ -30,11 +30,11 @@
 
 ## 4. 整个组合的波动率目标
 
-缩放整个组合，使其估计波动率保持在目标附近（比如 10–15%）。见[波动率管理组合](../strategies/multi-asset/volatility-targeting.md)，并运行 `python code/strategies/volatility_targeting.py`。
+缩放整个组合，使其估计波动率保持在目标附近（比如 10–15%）。见[波动率管理组合](../strategies/multi-asset/volatility-targeting.zh-CN.md)，并运行 `python code/strategies/volatility_targeting.py`。
 
 ## 5. 凯利公式（以及为什么不该用满凯利）
 
-数学上增长最优的仓位，但它对回撤极其残酷，且对优势估计的误差非常敏感。阅读[凯利页面](kelly.md)。
+数学上增长最优的仓位，但它对回撤极其残酷，且对优势估计的误差非常敏感。阅读[凯利页面](kelly.zh-CN.md)。
 
 ## 组合层面的限制
 
@@ -58,7 +58,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 Claude 交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 Claude 交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

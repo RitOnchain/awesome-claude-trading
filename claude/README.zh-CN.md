@@ -4,12 +4,12 @@
 
 | 页面 | 内容 |
 |---|---|
-| [🚀 入门](getting-started.md) | Claude 与 Claude Code 的区别、安装、第一次会话、项目搭建 |
-| [💬 100 条可复制提示词](prompts.md) | 学习、研究、编程、回测、风险、复盘，每条一键使用 |
-| [🔁 研究工作流](workflows.md) | 想法 → 规格 → 回测 → 前向滚动 → 怀疑者 → 模拟盘 → 实盘 |
-| [🧩 MCP 服务器、技能与 Agent](mcp-skills-agents.md) | 最好的数据、券商与研究工具，精选自 [quants.md](https://quants.md) |
-| [🛡️ 安全护栏](guardrails.md) | 在*你*明确放行前，让 Claude 始终停留在模拟盘 |
-| [📄 CLAUDE.md 模板](templates/CLAUDE.md) | 可直接放进交易研究仓库的项目说明 |
+| [🚀 入门](getting-started.zh-CN.md) | Claude 与 Claude Code 的区别、安装、第一次会话、项目搭建 |
+| [💬 100 条可复制提示词](prompts.zh-CN.md) | 学习、研究、编程、回测、风险、复盘，每条一键使用 |
+| [🔁 研究工作流](workflows.zh-CN.md) | 想法 → 规格 → 回测 → 前向滚动 → 怀疑者 → 模拟盘 → 实盘 |
+| [🧩 MCP 服务器、技能与 Agent](mcp-skills-agents.zh-CN.md) | 最好的数据、券商与研究工具，精选自 [quants.md](https://quants.md) |
+| [🛡️ 安全护栏](guardrails.zh-CN.md) | 在*你*明确放行前，让 Claude 始终停留在模拟盘 |
+| [📄 CLAUDE.md 模板](templates/CLAUDE.zh-CN.md) | 可直接放进交易研究仓库的项目说明 |
 
 ## Claude 擅长什么（以及不擅长什么）
 
@@ -50,7 +50,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

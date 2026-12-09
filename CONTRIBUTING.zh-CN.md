@@ -16,7 +16,7 @@
 2. **为每个策略引用来源**：作者、年份、标题、期刊。
 3. **诚实表述。** 每个策略页都要有「它是如何失效的」一节。
 4. **不放联盟/推荐链接**，不做付费推广，不写「保证收益」。
-5. **大白话。** 写给聪明的初学者；术语要定义或链接到[术语表](glossary.md)。
+5. **大白话。** 写给聪明的初学者；术语要定义或链接到[术语表](glossary.zh-CN.md)。
 
 ## 代码规则
 
@@ -36,7 +36,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](learning-map/README.md)** · **[🏠 首页](README.md)** · **[📈 策略](strategies/README.md)** · **[🤖 Claude 交易](claude/README.md)**
+**[🗺️ 学习地图](learning-map/README.zh-CN.md)** · **[🏠 首页](README.zh-CN.md)** · **[📈 策略](strategies/README.zh-CN.md)** · **[🤖 Claude 交易](claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

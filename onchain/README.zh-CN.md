@@ -4,16 +4,16 @@
 
 | 页面 | 内容 |
 |---|---|
-| [🔄 DeFi 与 AMM](defi-and-amms.md) | 自动做市商如何给交易定价、无常损失、把做 LP 当作做空波动率、MEV |
-| [🔎 链上数据](onchain-data.md) | 链上能测什么、免费数据源、哪些信号有证据 |
-| [🎲 预测市场](prediction-markets.md) | Polymarket 与 Kalshi：把价格当概率、校准、仓位 |
+| [🔄 DeFi 与 AMM](defi-and-amms.zh-CN.md) | 自动做市商如何给交易定价、无常损失、把做 LP 当作做空波动率、MEV |
+| [🔎 链上数据](onchain-data.zh-CN.md) | 链上能测什么、免费数据源、哪些信号有证据 |
+| [🎲 预测市场](prediction-markets.zh-CN.md) | Polymarket 与 Kalshi：把价格当概率、校准、仓位 |
 
 ## 策略库中的加密策略
 
-- [加密趋势跟踪](../strategies/crypto/crypto-trend-following.md)（含[可运行代码](../code/strategies/crypto_trend.py)）
-- [加密因子：规模与动量](../strategies/crypto/crypto-cross-sectional-factors.md)
-- [资金费率套利 / 现货与合约的基差](../strategies/crypto/funding-rate-basis.md)
-- [做市](../strategies/market-microstructure/market-making.md) · [订单簿失衡](../strategies/market-microstructure/order-book-imbalance.md) · [预测市场错价](../strategies/market-microstructure/prediction-market-mispricing.md)
+- [加密趋势跟踪](../strategies/crypto/crypto-trend-following.zh-CN.md)（含[可运行代码](../code/strategies/crypto_trend.py)）
+- [加密因子：规模与动量](../strategies/crypto/crypto-cross-sectional-factors.zh-CN.md)
+- [资金费率套利 / 现货与合约的基差](../strategies/crypto/funding-rate-basis.zh-CN.md)
+- [做市](../strategies/market-microstructure/market-making.zh-CN.md) · [订单簿失衡](../strategies/market-microstructure/order-book-imbalance.zh-CN.md) · [预测市场错价](../strategies/market-microstructure/prediction-market-mispricing.zh-CN.md)
 
 ## 加密有何不同（交易前必读）
 
@@ -44,7 +44,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

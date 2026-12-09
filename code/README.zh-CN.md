@@ -26,19 +26,19 @@ python code/strategies/time_series_momentum.py --synthetic
 
 | 脚本 | 策略 | 指南 |
 |---|---|---|
-| [momentum_cross_sectional.py](strategies/momentum_cross_sectional.py) | 跨行业 ETF 的 12-1 动量，多空 | [指南](../strategies/equities/cross-sectional-momentum.md) |
-| [short_term_reversal.py](strategies/short_term_reversal.py) | 周度输家 vs 赢家：看着成本如何把它吃掉 | [指南](../strategies/equities/short-term-reversal.md) |
-| [low_volatility.py](strategies/low_volatility.py) | 持有最平静的 30% 股票 | [指南](../strategies/equities/low-volatility.md) |
-| [betting_against_beta.py](strategies/betting_against_beta.py) | Beta 中性：做多低 beta / 做空高 beta | [指南](../strategies/equities/betting-against-beta.md) |
-| [pairs_trading.py](strategies/pairs_trading.py) | 滚动对冲比率 + z-score 进出场 | [指南](../strategies/equities/pairs-trading.md) |
-| [turn_of_month.py](strategies/turn_of_month.py) | 只在月末前后持有指数 | [指南](../strategies/equities/turn-of-the-month.md) |
-| [overnight_vs_intraday.py](strategies/overnight_vs_intraday.py) | 收益来自夜间还是白天？ | [指南](../strategies/equities/overnight-vs-intraday.md) |
-| [time_series_momentum.py](strategies/time_series_momentum.py) | 跨 10 个资产类别的趋势跟踪，按波动率定仓 | [指南](../strategies/multi-asset/time-series-momentum.md) |
-| [gtaa_trend_filter.py](strategies/gtaa_trend_filter.py) | 5 个资产类别 + 10 个月均线过滤 | [指南](../strategies/multi-asset/trend-filter-asset-allocation.md) |
-| [dual_momentum.py](strategies/dual_momentum.py) | 美股 vs 国际股票，否则债券 | [指南](../strategies/multi-asset/dual-momentum.md) |
-| [risk_parity.py](strategies/risk_parity.py) | 逆波动率权重 vs 60/40 | [指南](../strategies/multi-asset/risk-parity.md) |
-| [volatility_targeting.py](strategies/volatility_targeting.py) | 对单一资产维持恒定风险敞口 | [指南](../strategies/multi-asset/volatility-targeting.md) |
-| [crypto_trend.py](strategies/crypto_trend.py) | BTC/ETH 站上 50 日均线，按波动率定仓 | [指南](../strategies/crypto/crypto-trend-following.md) |
+| [momentum_cross_sectional.py](strategies/momentum_cross_sectional.py) | 跨行业 ETF 的 12-1 动量，多空 | [指南](../strategies/equities/cross-sectional-momentum.zh-CN.md) |
+| [short_term_reversal.py](strategies/short_term_reversal.py) | 周度输家 vs 赢家：看着成本如何把它吃掉 | [指南](../strategies/equities/short-term-reversal.zh-CN.md) |
+| [low_volatility.py](strategies/low_volatility.py) | 持有最平静的 30% 股票 | [指南](../strategies/equities/low-volatility.zh-CN.md) |
+| [betting_against_beta.py](strategies/betting_against_beta.py) | Beta 中性：做多低 beta / 做空高 beta | [指南](../strategies/equities/betting-against-beta.zh-CN.md) |
+| [pairs_trading.py](strategies/pairs_trading.py) | 滚动对冲比率 + z-score 进出场 | [指南](../strategies/equities/pairs-trading.zh-CN.md) |
+| [turn_of_month.py](strategies/turn_of_month.py) | 只在月末前后持有指数 | [指南](../strategies/equities/turn-of-the-month.zh-CN.md) |
+| [overnight_vs_intraday.py](strategies/overnight_vs_intraday.py) | 收益来自夜间还是白天？ | [指南](../strategies/equities/overnight-vs-intraday.zh-CN.md) |
+| [time_series_momentum.py](strategies/time_series_momentum.py) | 跨 10 个资产类别的趋势跟踪，按波动率定仓 | [指南](../strategies/multi-asset/time-series-momentum.zh-CN.md) |
+| [gtaa_trend_filter.py](strategies/gtaa_trend_filter.py) | 5 个资产类别 + 10 个月均线过滤 | [指南](../strategies/multi-asset/trend-filter-asset-allocation.zh-CN.md) |
+| [dual_momentum.py](strategies/dual_momentum.py) | 美股 vs 国际股票，否则债券 | [指南](../strategies/multi-asset/dual-momentum.zh-CN.md) |
+| [risk_parity.py](strategies/risk_parity.py) | 逆波动率权重 vs 60/40 | [指南](../strategies/multi-asset/risk-parity.zh-CN.md) |
+| [volatility_targeting.py](strategies/volatility_targeting.py) | 对单一资产维持恒定风险敞口 | [指南](../strategies/multi-asset/volatility-targeting.zh-CN.md) |
+| [crypto_trend.py](strategies/crypto_trend.py) | BTC/ETH 站上 50 日均线，按波动率定仓 | [指南](../strategies/crypto/crypto-trend-following.zh-CN.md) |
 
 每个脚本都支持 `--tickers`、`--start`、`--end`、`--cost-bps`、`--synthetic`、`--plot`，以及各自的参数（`--help` 可列出）。
 
@@ -59,7 +59,7 @@ report(backtest(px, weights, a.cost_bps), "my idea")
 
 ## 刻意的局限
 
-这是一个**教学引擎**：日线、收盘价成交、简单的成本模型、不按规模建模滑点、使用带幸存者偏差的免费 Yahoo 数据。认真研究请转向 [tools](../tools/README.md) 里的框架，并阅读[回测陷阱](../backtesting/pitfalls.md)。
+这是一个**教学引擎**：日线、收盘价成交、简单的成本模型、不按规模建模滑点、使用带幸存者偏差的免费 Yahoo 数据。认真研究请转向 [tools](../tools/README.zh-CN.md) 里的框架，并阅读[回测陷阱](../backtesting/pitfalls.zh-CN.md)。
 
 > [!TIP]
 > **觉得有用？** 我几乎每天都在 𝕏 上发布一个新的免费量化 / Claude 交易资源。  
@@ -69,7 +69,7 @@ report(backtest(px, weights, a.cost_bps), "my idea")
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

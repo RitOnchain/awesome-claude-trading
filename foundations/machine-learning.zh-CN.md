@@ -1,4 +1,4 @@
-<sub>[基础](README.md) · [English](machine-learning.md) | [简体中文](machine-learning.zh-CN.md)</sub>
+<sub>[基础](README.zh-CN.md) · [English](machine-learning.md) | [简体中文](machine-learning.zh-CN.md)</sub>
 
 # 🤖 面向交易者的机器学习（但别骗自己）
 
@@ -26,7 +26,7 @@ Ridge（L2）把系数往 0 收缩；Lasso（L1）把很多系数直接压成 0�
 
 ## PCA
 
-找出少数几个方向，解释众多相关序列的大部分变异（比如几百只股票背后的「市场」「行业」「利率」因子）。用于[统计套利](../strategies/equities/pca-statistical-arbitrage.md)、收益率曲线建模和风险模型。
+找出少数几个方向，解释众多相关序列的大部分变异（比如几百只股票背后的「市场」「行业」「利率」因子）。用于[统计套利](../strategies/equities/pca-statistical-arbitrage.zh-CN.md)、收益率曲线建模和风险模型。
 
 📘 [第 12 课 · PCA（3D）](https://hft.md/learn/pca/)
 
@@ -55,7 +55,7 @@ Ridge（L2）把系数往 0 收缩；Lasso（L1）把很多系数直接压成 0�
 
 - López de Prado，《Advances in Financial Machine Learning》（Wiley, 2018）
 - Jansen，《Machine Learning for Algorithmic Trading》（Packt, 2nd ed. 2020）
-- 更多见[书籍](../learn/books.md)和 [hft.md 量化书架](https://hft.md/quant-books/)
+- 更多见[书籍](../learn/books.zh-CN.md)和 [hft.md 量化书架](https://hft.md/quant-books/)
 
 ---
 
@@ -69,7 +69,7 @@ Ridge（L2）把系数往 0 收缩；Lasso（L1）把很多系数直接压成 0�
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

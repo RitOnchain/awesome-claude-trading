@@ -1,4 +1,4 @@
-<sub>[基础](README.md) · [English](options-math.md) | [简体中文](options-math.zh-CN.md)</sub>
+<sub>[基础](README.zh-CN.md) · [English](options-math.md) | [简体中文](options-math.zh-CN.md)</sub>
 
 # 🎢 面向交易者的期权数学
 
@@ -28,7 +28,7 @@ C − P = S − K·e^(−rT)（欧式期权，无分红）。若这个等式被�
 
 ## 隐含波动率
 
-把市场价格代入 Black–Scholes 反解 σ：这就是隐含波动率（IV），即市场对未来波动率的预测加上一层风险溢价。拿 IV 与实际波动率对比，就是[波动率风险溢价](../strategies/options-volatility/volatility-risk-premium.md)的基础。
+把市场价格代入 Black–Scholes 反解 σ：这就是隐含波动率（IV），即市场对未来波动率的预测加上一层风险溢价。拿 IV 与实际波动率对比，就是[波动率风险溢价](../strategies/options-volatility/volatility-risk-premium.zh-CN.md)的基础。
 
 📘 [隐含波动率](https://hft.md/formulas/options/implied-volatility/)
 
@@ -63,7 +63,7 @@ C − P = S − K·e^(−rT)（欧式期权，无分红）。若这个等式被�
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

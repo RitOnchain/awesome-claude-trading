@@ -1,4 +1,4 @@
-<sub>[风险管理](README.md) · [English](drawdowns-and-crashes.md)</sub>
+<sub>[风险管理](README.zh-CN.md) · [English](drawdowns-and-crashes.md)</sub>
 
 # 📉 回撤与崩盘
 
@@ -36,9 +36,9 @@
 hft.md 的指南 **[顶级基金如何挺过崩盘](https://hft.md/crash/)** 把它拆成五层：生存式仓位、风险平衡组合、趋势跟随与波动率目标、用期权做尾部对冲，以及把它们组合起来，附带实盘模型和 1987 年以来每一次崩盘。
 
 本仓库中：
-- **平衡：** [风险平价](../strategies/multi-asset/risk-parity.md)
-- **适应：** [时间序列动量](../strategies/multi-asset/time-series-momentum.md)、[趋势过滤资产配置](../strategies/multi-asset/trend-filter-asset-allocation.md)、[波动率目标](../strategies/multi-asset/volatility-targeting.md)
-- **定仓：** [仓位管理](position-sizing.md)、[凯利公式](kelly.md)
+- **平衡：** [风险平价](../strategies/multi-asset/risk-parity.zh-CN.md)
+- **适应：** [时间序列动量](../strategies/multi-asset/time-series-momentum.zh-CN.md)、[趋势过滤资产配置](../strategies/multi-asset/trend-filter-asset-allocation.zh-CN.md)、[波动率目标](../strategies/multi-asset/volatility-targeting.zh-CN.md)
+- **定仓：** [仓位管理](position-sizing.zh-CN.md)、[凯利公式](kelly.zh-CN.md)
 
 ## 你的崩盘演练
 
@@ -54,7 +54,7 @@ hft.md 的指南 **[顶级基金如何挺过崩盘](https://hft.md/crash/)** 把
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 Claude 交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 Claude 交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

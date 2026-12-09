@@ -4,9 +4,9 @@
 
 | 页面 | 你将学到 |
 |---|---|
-| [📐 仓位管理](position-sizing.md) | 固定比例、基于波动率、ATR、组合层面的限额 |
-| [🎯 凯利公式](kelly.md) | 增长最优的下注规模，以及为什么该用一半或更少 |
-| [📉 回撤与崩盘](drawdowns-and-crashes.md) | 亏损数学、崩盘史、专业基金如何自保 |
+| [📐 仓位管理](position-sizing.zh-CN.md) | 固定比例、基于波动率、ATR、组合层面的限额 |
+| [🎯 凯利公式](kelly.zh-CN.md) | 增长最优的下注规模，以及为什么该用一半或更少 |
+| [📉 回撤与崩盘](drawdowns-and-crashes.zh-CN.md) | 亏损数学、崩盘史、专业基金如何自保 |
 
 ## 防止爆仓的五条法则
 
@@ -30,7 +30,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

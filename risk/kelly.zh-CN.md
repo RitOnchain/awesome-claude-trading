@@ -1,4 +1,4 @@
-<sub>[风险管理](README.md) · [English](kelly.md)</sub>
+<sub>[风险管理](README.zh-CN.md) · [English](kelly.md)</sub>
 
 # 🎯 凯利公式
 
@@ -41,8 +41,8 @@
 
 ## 用在哪些地方
 
-- [预测市场](../onchain/prediction-markets.md)中的仓位（基于你概率优势的分数凯利）
-- [风险平价](../strategies/multi-asset/risk-parity.md)中的杠杆决策
+- [预测市场](../onchain/prediction-markets.zh-CN.md)中的仓位（基于你概率优势的分数凯利）
+- [风险平价](../strategies/multi-asset/risk-parity.zh-CN.md)中的杠杆决策
 - 面试经典题：见 [hft.md 题库](https://hft.md/questions/)
 
 > [!TIP]
@@ -53,7 +53,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 Claude 交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 Claude 交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

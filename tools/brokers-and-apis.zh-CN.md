@@ -1,8 +1,8 @@
-<sub>[工具](README.md) · [English](brokers-and-apis.md)</sub>
+<sub>[工具](README.zh-CN.md) · [English](brokers-and-apis.md)</sub>
 
 # 🏦 面向系统化交易者的券商与 API
 
-根据 **API**、**模拟交易**、**成本**和**你需要的市场**来选券商。然后只有在设好[护栏](../claude/guardrails.md)之后，才把它接到 Claude Code。
+根据 **API**、**模拟交易**、**成本**和**你需要的市场**来选券商。然后只有在设好[护栏](../claude/guardrails.zh-CN.md)之后，才把它接到 Claude Code。
 
 | 场所 | 市场 | 模拟交易 | Claude Code 工具 |
 |---|---|---|---|
@@ -43,7 +43,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 Claude 交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 Claude 交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

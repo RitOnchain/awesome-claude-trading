@@ -10,12 +10,12 @@
 
 - **Adverse selection（逆向选择）**：和比你更懂行情的人做对手盘；这是做市的主要成本。
 - **Alpha**：无法用市场或已知因子暴露解释的那部分收益。「技能」部分。📘 [CAPM](https://hft.md/formulas/risk/capm/)
-- **AMM（自动做市商）**：用公式（如 x·y = k）报价的智能合约。见 [DeFi 与 AMM](onchain/defi-and-amms.md)。
+- **AMM（自动做市商）**：用公式（如 x·y = k）报价的智能合约。见 [DeFi 与 AMM](onchain/defi-and-amms.zh-CN.md)。
 - **Annualise（年化）**：换算成年化数字：收益 × 252（天），波动率 × √252。加密用 365。
 - **Arbitrage（套利）**：从（理想上）无风险的价差中获利。真正的套利罕见且很快消失。
 - **ATR（平均真实波幅）**：含跳空的典型日内振幅；用于止损和定仓。
-- **Backtest（回测）**：在历史数据上模拟一个策略。见[回测](backtesting/README.md)。
-- **Backwardation（现货升水）**：期货比现货便宜 / 远月比近月便宜。见[商品套利](strategies/commodities/commodity-term-structure.md)。
+- **Backtest（回测）**：在历史数据上模拟一个策略。见[回测](backtesting/README.zh-CN.md)。
+- **Backwardation（现货升水）**：期货比现货便宜 / 远月比近月便宜。见[商品套利](strategies/commodities/commodity-term-structure.zh-CN.md)。
 - **Basis（基差）**：期货/永续与现货之间的价差。
 - **Basis point（bp，基点）**：0.01%。10 bps = 0.1%。
 - **Bayes' theorem（贝叶斯定理）**：如何用证据更新信念。📘 [贝叶斯](https://hft.md/formulas/probability/bayes-theorem/)
@@ -23,8 +23,8 @@
 - **Bid / ask（买价 / 卖价）**：买方愿出的最高价 / 卖方愿接受的最低价。📘 [价差](https://hft.md/formulas/market-making/bid-ask-spread/)
 - **Black–Scholes**：经典的期权定价模型。📘 [看涨](https://hft.md/formulas/options/black-scholes-call/)
 - **Calmar ratio**：年化收益 ÷ 最大回撤幅度。
-- **Carry（套利收益）**：价格不变时你能赚到的收益（利差、展期收益、资金费）。见[外汇套利](strategies/currencies/fx-carry.md)。
-- **Cointegration（协整）**：两个价格可以各自游走，但长期被绑在一起；是[配对交易](strategies/equities/pairs-trading.md)的基础。
+- **Carry（套利收益）**：价格不变时你能赚到的收益（利差、展期收益、资金费）。见[外汇套利](strategies/currencies/fx-carry.zh-CN.md)。
+- **Cointegration（协整）**：两个价格可以各自游走，但长期被绑在一起；是[配对交易](strategies/equities/pairs-trading.zh-CN.md)的基础。
 - **Contango（期货升水）**：期货高于现货 / 远月高于近月；对不断展期的多头持有者是有成本的。
 - **Correlation（相关性）**：−1 到 +1 的联动度量。📘 [相关性](https://hft.md/formulas/probability/correlation/)
 - **Cross-sectional（横截面）**：在同一时点比较多个资产（排序并挑选）。与时间序列相对。
@@ -43,7 +43,7 @@
 - **EWMA**：指数加权移动平均；越近的数据权重越大。📘 [EWMA 波动率](https://hft.md/formulas/time-series/ewma-volatility/)
 - **Factor（因子）**：驱动众多资产收益的共同来源（市场、价值、动量、规模……）。
 - **Fat tails（厚尾）**：极端波动出现的频率高于正态分布的预测。
-- **Funding rate（资金费率）**：永续合约中多空双方之间的定期支付。见[资金费基差](strategies/crypto/funding-rate-basis.md)。
+- **Funding rate（资金费率）**：永续合约中多空双方之间的定期支付。见[资金费基差](strategies/crypto/funding-rate-basis.zh-CN.md)。
 - **Gamma**：delta 变化的快慢。📘 [Gamma](https://hft.md/formulas/options/gamma/)
 - **GARCH**：一种波动率取决于近期冲击与过去波动率的模型。📘 [GARCH](https://hft.md/formulas/time-series/garch/)
 - **Gross / net（毛 / 净）**：成本前 / 成本后。
@@ -58,7 +58,7 @@
 - **Impermanent loss（无常损失）**：价格变动时，AMM 流动性提供者相对于直接持有的亏损。
 - **Implementation shortfall（实施落差）**：决策价格与实际成交价格之差。📘 [IS](https://hft.md/formulas/market-making/implementation-shortfall/)
 - **Implied volatility（隐含波动率）**：让期权模型价格与市场价一致的波动率。📘 [IV](https://hft.md/formulas/options/implied-volatility/)
-- **Kelly criterion（凯利公式）**：增长最优的下注规模。见[凯利](risk/kelly.md)。📘 [凯利](https://hft.md/formulas/risk/kelly-criterion/)
+- **Kelly criterion（凯利公式）**：增长最优的下注规模。见[凯利](risk/kelly.zh-CN.md)。📘 [凯利](https://hft.md/formulas/risk/kelly-criterion/)
 - **Leverage（杠杆）**：超过本金的敞口。
 - **Limit order / market order（限价单 / 市价单）**：只在你的价格或更优价成交 / 立即以最优可得价成交。
 - **Liquidation（强平）**：保证金耗尽时杠杆仓位被强制平仓；加密永续上是自动发生的。
@@ -69,11 +69,11 @@
 ## M–O
 
 - **Market impact（市场冲击）**：你自己的交易把价格推动了多少。📘 [平方根冲击](https://hft.md/formulas/market-making/square-root-impact/)
-- **Market making（做市）**：同时报出买价和卖价以赚取价差。见[做市](strategies/market-microstructure/market-making.md)。
+- **Market making（做市）**：同时报出买价和卖价以赚取价差。见[做市](strategies/market-microstructure/market-making.zh-CN.md)。
 - **Mean reversion（均值回归）**：某个量有回到平均值附近的倾向。
 - **MEV**：通过安排区块链交易顺序获取的利润。见 [DeFi 与 AMM](onchain/defi-and-amms.md#mev-maximal-extractable-value)。
 - **Microprice（微价格）**：按订单簿失衡调整后的中间价。📘 [微价格](https://hft.md/formulas/market-making/microprice/)
-- **Momentum（动量）**：近期赢家倾向于继续赢。见[动量](strategies/equities/cross-sectional-momentum.md)。
+- **Momentum（动量）**：近期赢家倾向于继续赢。见[动量](strategies/equities/cross-sectional-momentum.zh-CN.md)。
 - **Order book（订单簿）**：所有挂着的买卖限价单列表。
 - **Overfitting（过拟合）**：拟合了噪声的模型。📘 [偏差–方差](https://hft.md/formulas/regression/bias-variance/)
 
@@ -83,13 +83,13 @@
 - **PCA（主成分分析）**：找出解释大部分联动的少数几个因子。📘 [PCA](https://hft.md/formulas/regression/pca/)
 - **Perpetual swap（永续合约）**：没有到期日的期货合约，靠资金费维持贴近现货。
 - **Point-in-time data（时点数据）**：严格按每个历史日期当时已知的样子提供的数据。
-- **Position sizing（仓位管理）**：决定交易多少。见[定仓](risk/position-sizing.md)。📘 [仓位管理](https://hft.md/formulas/risk/position-sizing/)
+- **Position sizing（仓位管理）**：决定交易多少。见[定仓](risk/position-sizing.zh-CN.md)。📘 [仓位管理](https://hft.md/formulas/risk/position-sizing/)
 - **p-value（p 值）**：如果没有真实效应，得到至少这么极端结果的概率。📘 [p 值](https://hft.md/formulas/statistics/p-value/)
 - **R-multiple（R 倍数）**：交易盈亏除以所冒风险（1R = 初始风险）。
 - **Rebalance（再平衡）**：把权重重新调回目标值。
 - **Regime（市场状态）**：行为相对稳定的一段市场环境（如低利率、高通胀）。
 - **Risk of ruin（破产风险）**：亏到无法继续的概率。📘 [破产风险](https://hft.md/formulas/risk/risk-of-ruin/)
-- **Risk parity（风险平价）**：给资产配权，使每个资产贡献相同的风险。见[风险平价](strategies/multi-asset/risk-parity.md)。
+- **Risk parity（风险平价）**：给资产配权，使每个资产贡献相同的风险。见[风险平价](strategies/multi-asset/risk-parity.zh-CN.md)。
 - **Risk premium（风险溢价）**：为承担别人想回避的风险而获得的额外预期收益。
 
 ## S–T
@@ -104,7 +104,7 @@
 - **Survivorship bias（幸存者偏差）**：只在存活下来的资产上测试。见[陷阱](backtesting/pitfalls.md#2-survivorship-bias)。
 - **t-statistic（t 统计量）**：估计值 ÷ 其标准误；对策略而言 ≈ 夏普 × √年数。📘 [t 统计量](https://hft.md/formulas/statistics/t-statistic/)
 - **Theta**：期权每天因时间流逝损失的价值。📘 [Theta](https://hft.md/formulas/options/theta/)
-- **Time-series momentum（时间序列动量）**：资产自身过去的收益能预测它未来的收益。见 [TSMOM](strategies/multi-asset/time-series-momentum.md)。
+- **Time-series momentum（时间序列动量）**：资产自身过去的收益能预测它未来的收益。见 [TSMOM](strategies/multi-asset/time-series-momentum.zh-CN.md)。
 - **Turnover（换手率）**：每期交易掉组合的多大比例；决定成本。
 
 ## U–Z
@@ -113,7 +113,7 @@
 - **VaR（在险价值）**：在 x% 置信度下不会被超过的亏损。📘 [VaR](https://hft.md/formulas/risk/value-at-risk/)
 - **Vega**：期权价格对隐含波动率的敏感度。📘 [Vega](https://hft.md/formulas/options/vega/)
 - **Volatility（波动率）**：收益的标准差，默认的风险度量。📘 [波动率缩放](https://hft.md/formulas/time-series/volatility-scaling/)
-- **Volatility targeting（波动率目标）**：缩放敞口以维持恒定风险。见[波动率目标](strategies/multi-asset/volatility-targeting.md)。
+- **Volatility targeting（波动率目标）**：缩放敞口以维持恒定风险。见[波动率目标](strategies/multi-asset/volatility-targeting.zh-CN.md)。
 - **VWAP（成交量加权均价）**：按成交量加权的平均价格；既是基准也是一种执行算法。📘 [VWAP](https://hft.md/formulas/market-making/vwap/)
 - **Walk-forward（前向滚动）**：反复在过去数据上优化、在下一段未见过的时期上测试。
 - **Z-score（Z 分数）**：某个值偏离其均值多少个标准差。📘 [Z 分数](https://hft.md/formulas/distributions/z-score/)
@@ -128,7 +128,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](learning-map/README.md)** · **[🏠 首页](README.md)** · **[📈 策略](strategies/README.md)** · **[🤖 用 Claude 做交易](claude/README.md)**
+**[🗺️ 学习地图](learning-map/README.zh-CN.md)** · **[🏠 首页](README.zh-CN.md)** · **[📈 策略](strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

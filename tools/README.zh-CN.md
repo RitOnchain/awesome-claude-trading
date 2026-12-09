@@ -5,7 +5,7 @@
 **快速跳转：** [回测](#backtesting--research-frameworks) · [实盘与机器人](#live-trading-engines--bots) · [加密](#crypto) · [指标](#indicators--technical-analysis) · [绩效与风险](#performance-risk--portfolio-analytics) · [组合优化](#portfolio-optimisation) · [定价与衍生品](#pricing--derivatives) · [数据](#data-access) · [机器学习与 AI](#machine-learning--ai) · [时间序列](#time-series--statistics) · [存储与计算](#storage--compute) · [可视化](#visualisation) · [AI Agent](#ai-trading-agents)
 
 > [!TIP]
-> 想要能直接插进 **Claude Code** 的工具？见 [MCP 服务器、技能与 Agent](../claude/mcp-skills-agents.md) 以及 **[quants.md](https://quants.md)** 上的完整目录。想看 93 个带许可证与活跃度评级的开源「仓库里的对冲基金」系统，见 **[hft.md/open-hf](https://hft.md/open-hf/)**。
+> 想要能直接插进 **Claude Code** 的工具？见 [MCP 服务器、技能与 Agent](../claude/mcp-skills-agents.zh-CN.md) 以及 **[quants.md](https://quants.md)** 上的完整目录。想看 93 个带许可证与活跃度评级的开源「仓库里的对冲基金」系统，见 **[hft.md/open-hf](https://hft.md/open-hf/)**。
 
 ## 回测与研究框架
 
@@ -89,7 +89,7 @@
 | [FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) | Python | 查找代码：30 万+ 已分类的标的 |
 | [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | Python | 从原始报表算出透明的比率与模型 |
 
-更多：[数据源指南](data-sources.md)
+更多：[数据源指南](data-sources.zh-CN.md)
 
 ## 机器学习与 AI
 
@@ -148,7 +148,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

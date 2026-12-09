@@ -1,4 +1,4 @@
-<sub>[Claude 交易](README.md) · [English](mcp-skills-agents.md)</sub>
+<sub>[Claude 交易](README.zh-CN.md) · [English](mcp-skills-agents.md)</sub>
 
 # 🧩 用于交易的 MCP 服务器、技能与代理
 
@@ -7,7 +7,7 @@ Claude Code 通过 **MCP 服务器**（实时数据和券商连接）、**技能
 **资金标签：** 🟢 只读 · 🟡 模拟优先 · 🔴 可实盘交易
 
 > [!IMPORTANT]
-> 在安装任何标为 🔴 的东西**之前**，先装好[护栏](guardrails.md)。
+> 在安装任何标为 🔴 的东西**之前**，先装好[护栏](guardrails.zh-CN.md)。
 
 ---
 
@@ -90,7 +90,7 @@ Claude Code 通过 **MCP 服务器**（实时数据和券商连接）、**技能
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 Claude 交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 Claude 交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

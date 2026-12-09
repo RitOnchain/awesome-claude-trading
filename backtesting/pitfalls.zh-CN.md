@@ -1,4 +1,4 @@
-<sub>[回测](README.md) · [English](pitfalls.md)</sub>
+<sub>[回测](README.zh-CN.md) · [English](pitfalls.md)</sub>
 
 # ⚠️ 回测的 12 个陷阱
 
@@ -26,7 +26,7 @@
 
 **是什么：** 假设你能以收盘价免费成交。
 
-**怎么修：** 每笔交易都收取手续费 + 半个买卖价差 + 滑点；做空加借券费，杠杆/永续加资金费率。然后把成本估计**翻倍**，看优势是否还在。高换手策略（[短期反转](../strategies/equities/short-term-reversal.md)）的生死就在此一举。
+**怎么修：** 每笔交易都收取手续费 + 半个买卖价差 + 滑点；做空加借券费，杠杆/永续加资金费率。然后把成本估计**翻倍**，看优势是否还在。高换手策略（[短期反转](../strategies/equities/short-term-reversal.zh-CN.md)）的生死就在此一举。
 
 ## 4. 不现实的成交与容量
 
@@ -70,7 +70,7 @@
 
 **是什么：** 只看总收益。一个年化 30%、回撤 −70% 的策略，根本不是你会一直拿住的策略。
 
-**怎么修：** 看[最大回撤](https://hft.md/formulas/risk/max-drawdown/)、最差月份、underwater 时长和[期望损失](https://hft.md/formulas/risk/expected-shortfall/)。见[指标](metrics.md)。
+**怎么修：** 看[最大回撤](https://hft.md/formulas/risk/max-drawdown/)、最差月份、underwater 时长和[期望损失](https://hft.md/formulas/risk/expected-shortfall/)。见[指标](metrics.zh-CN.md)。
 
 ## 11. 隐藏的杠杆与 beta
 
@@ -100,7 +100,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 Claude 交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 Claude 交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

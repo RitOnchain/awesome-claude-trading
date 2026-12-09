@@ -3,7 +3,7 @@
 从零到安全运行一个策略的七个阶段。每个阶段都列出**要学什么**、**去哪学**（本仓库 + [hft.md](https://hft.md) 上的免费 3D 课程）、**一条学得更快的 Claude 提示词**，以及一个**检查点**，让你知道什么时候可以继续往前走。
 
 > [!TIP]
-> 时间紧？跟着 **[30 天计划](30-day-plan.md)** 走：每天专注一小时。
+> 时间紧？跟着 **[30 天计划](30-day-plan.zh-CN.md)** 走：每天专注一小时。
 
 ```mermaid
 flowchart TD
@@ -39,7 +39,7 @@ flowchart TD
 - 「优势（edge）」是**扣除成本后**微小但可重复的有利条件。大多数公开的优势都比看起来小。
 - 早期最大的风险是**骗自己**（糟糕的回测）和**仓位过重**（爆仓），而不是选了「错」的策略。
 
-**阅读：** [策略族一览](../strategies/README.md#families-at-a-glance) · [12 个回测陷阱](../backtesting/pitfalls.md)（略读）· [术语表](../glossary.md)
+**阅读：** [策略族一览](../strategies/README.md#families-at-a-glance) · [12 个回测陷阱](../backtesting/pitfalls.zh-CN.md)（略读）· [术语表](../glossary.zh-CN.md)
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=I%27m%20brand%20new%20to%20quantitative%20trading.%20In%20under%20600%20words%20explain%3A%20what%20systematic%20trading%20is%2C%20what%20an%20%22edge%22%20is%2C%20why%20most%20retail%20traders%20lose%20money%2C%20and%20the%205%20most%20important%20habits%20of%20people%20who%20survive%20long%20enough%20to%20get%20good.%20Use%20plain%20English%20and%20one%20analogy.)
 
@@ -62,7 +62,7 @@ flowchart TD
 | 置信区间与 t 统计量 | [统计](../foundations/statistics.md#confidence-intervals-and-t-statistics) | [第 07 课](https://hft.md/learn/confidence-intervals/) |
 | 回归 | [统计](../foundations/statistics.md#regression) | [第 10 课](https://hft.md/learn/regression/) |
 
-可选深入：[时间序列](../foundations/time-series.md) · [机器学习](../foundations/machine-learning.md) · [期权数学](../foundations/options-math.md) · [全部 94 个 3D 公式](https://hft.md/formulas/)
+可选深入：[时间序列](../foundations/time-series.zh-CN.md) · [机器学习](../foundations/machine-learning.zh-CN.md) · [期权数学](../foundations/options-math.zh-CN.md) · [全部 94 个 3D 公式](https://hft.md/formulas/)
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Be%20my%20probability%20tutor%20for%20trading.%20Give%20me%2010%20short%20problems%20that%20build%20from%20coin%20flips%20to%20expected%20value%20of%20a%20trade%20with%20costs%2C%20to%20variance%20of%20a%20portfolio%20of%20two%20correlated%20assets.%20Give%20one%20problem%20at%20a%20time%2C%20wait%20for%20my%20answer%2C%20then%20explain%20the%20solution%20and%20the%20trading%20intuition.)
 
@@ -76,8 +76,8 @@ flowchart TD
 
 - 工具：股票、ETF、期货、期权、外汇、永续合约。你实际买的是什么。
 - 简单收益 vs 对数收益、复权价格、拆股与分红（[hft.md 公式](https://hft.md/formulas/time-series/simple-vs-log-returns/)）
-- 免费数据：[数据源](../tools/data-sources.md) · 券商/API：[券商与 API](../tools/brokers-and-apis.md)
-- 配置 Python：[code/README.md](../code/README.md)
+- 免费数据：[数据源](../tools/data-sources.zh-CN.md) · 券商/API：[券商与 API](../tools/brokers-and-apis.zh-CN.md)
+- 配置 Python：[code/README.md](../code/README.zh-CN.md)
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Write%20a%20beginner-friendly%20Python%20script%20using%20yfinance%20and%20pandas%20that%20downloads%2010%20years%20of%20daily%20prices%20for%20SPY%2C%20TLT%20and%20GLD%2C%20computes%20daily%20simple%20and%20log%20returns%2C%20annualised%20volatility%2C%20the%20correlation%20matrix%20and%20the%20max%20drawdown%20of%20each%2C%20and%20prints%20a%20tidy%20table.%20Explain%20each%20line%20in%20a%20comment.%20Then%20list%205%20data%20traps%20%28adjustments%2C%20gaps%2C%20survivorship...%29%20I%20should%20watch%20for.)
 
@@ -91,14 +91,14 @@ flowchart TD
 
 先学这六个（覆盖了大多数策略族）：
 
-1. [时间序列动量](../strategies/multi-asset/time-series-momentum.md)：趋势
-2. [横截面动量](../strategies/equities/cross-sectional-momentum.md)：相对强弱
-3. [价值](../strategies/equities/value-book-to-market.md)：便宜
-4. [低波动](../strategies/equities/low-volatility.md)：防御
-5. [外汇套利](../strategies/currencies/fx-carry.md)：套利 / 崩盘风险
-6. [配对交易](../strategies/equities/pairs-trading.md)：相对价值
+1. [时间序列动量](../strategies/multi-asset/time-series-momentum.zh-CN.md)：趋势
+2. [横截面动量](../strategies/equities/cross-sectional-momentum.zh-CN.md)：相对强弱
+3. [价值](../strategies/equities/value-book-to-market.zh-CN.md)：便宜
+4. [低波动](../strategies/equities/low-volatility.zh-CN.md)：防御
+5. [外汇套利](../strategies/currencies/fx-carry.zh-CN.md)：套利 / 崩盘风险
+6. [配对交易](../strategies/equities/pairs-trading.zh-CN.md)：相对价值
 
-然后浏览[完整的 44 个策略库](../strategies/README.md)。凡带 ✅ 的都可以跑代码。
+然后浏览[完整的 44 个策略库](../strategies/README.zh-CN.md)。凡带 ✅ 的都可以跑代码。
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=Explain%20the%20difference%20between%20risk-premium%20strategies%20%28you%20get%20paid%20for%20bearing%20a%20risk%29%2C%20behavioural%20anomalies%20%28you%20exploit%20others%27%20mistakes%29%20and%20structural%20edges%20%28you%20get%20paid%20for%20providing%20a%20service%20like%20liquidity%29.%20Give%203%20examples%20of%20each%20from%20quant%20trading%2C%20and%20for%20each%20explain%20what%20would%20make%20the%20edge%20disappear.)
 
@@ -110,7 +110,7 @@ flowchart TD
 
 **目标：** 一个你愿意拿自己的钱去相信的回测。
 
-- 读：[12 个陷阱](../backtesting/pitfalls.md) → [指标](../backtesting/metrics.md) → [起飞前检查清单](../backtesting/checklist.md)
+- 读：[12 个陷阱](../backtesting/pitfalls.zh-CN.md) → [指标](../backtesting/metrics.zh-CN.md) → [起飞前检查清单](../backtesting/checklist.zh-CN.md)
 - 跑：`python code/strategies/momentum_cross_sectional.py --synthetic`，然后在随机数据上试一个策略。如果它在随机数据上表现很好，那说明有问题。
 - 数学：[第 09 课 · 偏差–方差](https://hft.md/learn/bias-variance/)（为什么过拟合会发生）
 - Claude Code：quants.md 上的 [/backtest](https://quants.md/commands/backtest/) · [/walkforward](https://quants.md/commands/walkforward/) · [backtest-skeptic Agent](https://quants.md/agents/backtest-skeptic/)
@@ -125,7 +125,7 @@ flowchart TD
 
 **目标：** 活下来。收益是之后的事。
 
-- 读：[仓位管理](../risk/position-sizing.md) · [凯利公式](../risk/kelly.md) · [回撤与崩盘](../risk/drawdowns-and-crashes.md)
+- 读：[仓位管理](../risk/position-sizing.zh-CN.md) · [凯利公式](../risk/kelly.zh-CN.md) · [回撤与崩盘](../risk/drawdowns-and-crashes.zh-CN.md)
 - 数学：[第 20 课 · 凯利](https://hft.md/learn/kelly/) · [破产风险](https://hft.md/formulas/risk/risk-of-ruin/) · [顶级基金如何在崩盘中生存](https://hft.md/crash/)
 - 跑：`python code/strategies/volatility_targeting.py --synthetic`
 
@@ -139,10 +139,10 @@ flowchart TD
 
 **目标：** 把 Claude Code 当作研究助手，又不让它伤到你。
 
-- [Claude Code 入门](../claude/getting-started.md) → [工作流](../claude/workflows.md) → [提示词](../claude/prompts.md)
-- 加入数据/券商工具：[MCP 服务器、技能与 Agent](../claude/mcp-skills-agents.md)（精选自 [quants.md](https://quants.md)）
-- 在连接任何券商**之前**先装好护栏：[安全护栏](../claude/guardrails.md)
-- 把 [CLAUDE.md 模板](../claude/templates/CLAUDE.md) 放进你的项目
+- [Claude Code 入门](../claude/getting-started.zh-CN.md) → [工作流](../claude/workflows.zh-CN.md) → [提示词](../claude/prompts.zh-CN.md)
+- 加入数据/券商工具：[MCP 服务器、技能与 Agent](../claude/mcp-skills-agents.zh-CN.md)（精选自 [quants.md](https://quants.md)）
+- 在连接任何券商**之前**先装好护栏：[安全护栏](../claude/guardrails.zh-CN.md)
+- 把 [CLAUDE.md 模板](../claude/templates/CLAUDE.zh-CN.md) 放进你的项目
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=Read%20claude%2Fworkflows.md.%20Then%20take%20me%20through%20workflow%201%20%28idea%20to%20spec%29%20for%20a%20simple%20trend-following%20idea%20on%20SPY%2C%20TLT%20and%20GLD.%20Ask%20me%20one%20question%20at%20a%20time%2C%20write%20the%20spec%20to%20my-strategy-spec.md%2C%20and%20then%20implement%20and%20run%20the%20backtest%20in%20a%20new%20file%20using%20code%2Fqtlib.py.&repo=RitOnchain%2Fawesome-claude-trading)
 
@@ -167,11 +167,11 @@ flowchart TD
 
 ## 🎯 支线任务：量化面试
 
-目标是 Jane Street、Citadel、Optiver、HRT、SIG？→ **[面试准备](../interview-prep/README.md)**，再加上 [hft.md 题库](https://hft.md/questions/)（50 道真题配模拟器）和 [Jane Street 资源列表](https://hft.md/jane-street/)。
+目标是 Jane Street、Citadel、Optiver、HRT、SIG？→ **[面试准备](../interview-prep/README.zh-CN.md)**，再加上 [hft.md 题库](https://hft.md/questions/)（50 道真题配模拟器）和 [Jane Street 资源列表](https://hft.md/jane-street/)。
 
 ## 🪙 支线任务：链上量化
 
-加密原生玩家？→ **[链上量化](../onchain/README.md)**：资金费率、基差、AMM、MEV、链上数据与预测市场。
+加密原生玩家？→ **[链上量化](../onchain/README.zh-CN.md)**：资金费率、基差、AMM、MEV、链上数据与预测市场。
 
 > [!TIP]
 > **觉得有用？** 我几乎每天都在 𝕏 上发布一个新的免费量化 / Claude 交易资源。  
@@ -181,7 +181,7 @@ flowchart TD
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

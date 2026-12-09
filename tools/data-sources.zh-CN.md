@@ -1,4 +1,4 @@
-<sub>[工具](README.md) · [English](data-sources.md)</sub>
+<sub>[工具](README.zh-CN.md) · [English](data-sources.md)</sub>
 
 # 📡 数据源
 
@@ -13,7 +13,7 @@
 | [Massive（原 Polygon）](https://quants.md/mcps/mcp-massive/) | 免费档 / 付费 | 股票、期权、外汇、加密、新闻；官方 MCP |
 | [Financial Datasets](https://quants.md/mcps/financial-datasets-mcp-server/) | 付费 | 为 AI 代理整理好的价格、财报与申报文件 |
 | [SEC EDGAR](https://www.sec.gov/edgar/search/) | 免费 | 美国官方申报文件；用 [edgartools](https://github.com/dgunning/edgartools) 或 [SEC EDGAR MCP](https://quants.md/mcps/sec-edgar-mcp/) |
-| 券商 API（Alpaca、IBKR、Zerodha…） | 需账户 | 往往是最好的免费实时数据，见[券商与 API](brokers-and-apis.md) |
+| 券商 API（Alpaca、IBKR、Zerodha…） | 需账户 | 往往是最好的免费实时数据，见[券商与 API](brokers-and-apis.zh-CN.md) |
 | [quants.md 上的印度市场](https://quants.md/brokers/zerodha/) | 免费 / 账户 | 经 Kite MCP 和社区服务器访问 NSE/BSE |
 
 ## 因子与学术数据
@@ -50,7 +50,7 @@
 | [Bitquery](https://quants.md/mcps/bitquery-mcp/) | 链上交易分析 |
 | [0xArchive](https://quants.md/mcps/0xarchive-mcp/) | 历史 Hyperliquid 与 Lighter 订单簿、交易、资金费率 |
 
-见[链上数据](../onchain/onchain-data.md)了解什么值得衡量。
+见[链上数据](../onchain/onchain-data.zh-CN.md)了解什么值得衡量。
 
 ## 谁在交易什么（公开申报）
 
@@ -74,7 +74,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 Claude 交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 Claude 交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

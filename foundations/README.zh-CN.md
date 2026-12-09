@@ -4,11 +4,11 @@
 
 | 页面 | 涵盖内容 | 交互式 |
 |---|---|---|
-| [🎲 概率](probability.md) | 贝叶斯、期望值、方差、厚尾、相关性 | [hft.md 第 1–5 课](https://hft.md/learn/) |
-| [📊 统计](statistics.md) | 大数定律与中心极限定理、置信区间、t 统计量、回归、多重检验 | [第 6–7、10 课](https://hft.md/learn/) |
-| [⏱️ 时间序列](time-series.md) | 收益率、自相关、均值回归、波动率聚集、GARCH | [时间序列公式](https://hft.md/formulas/time-series/) |
-| [🤖 机器学习](machine-learning.md) | 过拟合、偏差–方差、正则化、PCA、正确的验证方法 | [第 8–12 课](https://hft.md/learn/) |
-| [🎢 期权数学](options-math.md) | 收益结构、Black–Scholes、希腊字母、隐含波动率 | [期权公式](https://hft.md/formulas/options/) |
+| [🎲 概率](probability.zh-CN.md) | 贝叶斯、期望值、方差、厚尾、相关性 | [hft.md 第 1–5 课](https://hft.md/learn/) |
+| [📊 统计](statistics.zh-CN.md) | 大数定律与中心极限定理、置信区间、t 统计量、回归、多重检验 | [第 6–7、10 课](https://hft.md/learn/) |
+| [⏱️ 时间序列](time-series.zh-CN.md) | 收益率、自相关、均值回归、波动率聚集、GARCH | [时间序列公式](https://hft.md/formulas/time-series/) |
+| [🤖 机器学习](machine-learning.zh-CN.md) | 过拟合、偏差–方差、正则化、PCA、正确的验证方法 | [第 8–12 课](https://hft.md/learn/) |
+| [🎢 期权数学](options-math.zh-CN.md) | 收益结构、Black–Scholes、希腊字母、隐含波动率 | [期权公式](https://hft.md/formulas/options/) |
 
 > [!TIP]
 > 更喜欢读书？hft.md 的 **[量化书架](https://hft.md/quant-books/)** 有 216 本数学与量化书，按阅读地图排列。你甚至可以用一个链接把整架书交给 Claude：**[hft.md/books/llms](https://hft.md/books/llms/)**。
@@ -40,7 +40,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

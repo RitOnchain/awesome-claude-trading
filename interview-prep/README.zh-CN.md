@@ -6,11 +6,11 @@
 
 | 周 | 重点 | 练习 |
 |---|---|---|
-| 1 | 概率与期望值 | [hft.md 第 1–5 课](https://hft.md/learn/) · [概率页](../foundations/probability.md) |
+| 1 | 概率与期望值 | [hft.md 第 1–5 课](https://hft.md/learn/) · [概率页](../foundations/probability.zh-CN.md) |
 | 2 | 条件概率、贝叶斯、组合数学 | [贝叶斯公式](https://hft.md/formulas/probability/) · *绿皮书* 第 4 章 |
 | 3 | 心算（速度 + 准确） | [心算公式](https://hft.md/formulas/mental-math/) · 下方计时训练 |
 | 4 | 做市与下注游戏 | [做市](https://hft.md/learn/market-making/) · [掷骰游戏](https://hft.md/learn/market-making-game/) · [案例](https://hft.md/learn/market-making-cases/) |
-| 5 | 统计、回归、编程 | [统计页](../foundations/statistics.md) · LeetCode 类题目 |
+| 5 | 统计、回归、编程 | [统计页](../foundations/statistics.zh-CN.md) · LeetCode 类题目 |
 | 6 | 模拟面试 | [hft.md 题库](https://hft.md/questions/) + 下方 Claude 提示词 |
 
 ## 题库
@@ -32,7 +32,7 @@
 
 ## 经典书籍
 
-*A Practical Guide to Quantitative Finance Interviews*（Zhou）· *Heard on the Street*（Crack）· *Fifty Challenging Problems in Probability*（Mosteller）· *Quant Job Interview Questions and Answers*（Joshi）。更多见[书籍页](../learn/books.md)和 [hft.md 资源页](https://hft.md/resources/)（公司、课程、书）。
+*A Practical Guide to Quantitative Finance Interviews*（Zhou）· *Heard on the Street*（Crack）· *Fifty Challenging Problems in Probability*（Mosteller）· *Quant Job Interview Questions and Answers*（Joshi）。更多见[书籍页](../learn/books.zh-CN.md)和 [hft.md 资源页](https://hft.md/resources/)（公司、课程、书）。
 
 > [!TIP]
 > **觉得有用？** 我几乎每天都在 𝕏 上发布一个新的免费量化 / Claude 交易资源。  
@@ -42,7 +42,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

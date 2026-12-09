@@ -1,4 +1,4 @@
-<sub>[Claude 交易](README.md) · [English](guardrails.md)</sub>
+<sub>[Claude 交易](README.zh-CN.md) · [English](guardrails.md)</sub>
 
 # 🛡️ 护栏：在你发话之前，让 Claude 只做模拟盘
 
@@ -48,7 +48,7 @@ quants.md 给每个资源打上 **Read-only（只读）**、**Paper first（模�
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 Claude 交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 Claude 交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

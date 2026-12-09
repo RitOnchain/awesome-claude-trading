@@ -4,9 +4,9 @@
 
 | 页面 | 你将学到 |
 |---|---|
-| [⚠️ 12 个陷阱](pitfalls.md) | 每一种常见的「回测说谎」方式，以及各自的解法 |
-| [📏 真正重要的指标](metrics.md) | 夏普、回撤、换手率、t 统计量，以及该忽略哪些 |
-| [✅ 起飞前检查清单](checklist.md) | 信任一个结果之前要做的 25 项检查 |
+| [⚠️ 12 个陷阱](pitfalls.zh-CN.md) | 每一种常见的「回测说谎」方式，以及各自的解法 |
+| [📏 真正重要的指标](metrics.zh-CN.md) | 夏普、回撤、换手率、t 统计量，以及该忽略哪些 |
+| [✅ 起飞前检查清单](checklist.zh-CN.md) | 信任一个结果之前要做的 25 项检查 |
 
 ## 三条黄金法则
 
@@ -14,7 +14,7 @@
 2. **计入真实的成本。** 佣金、买卖价差、滑点、融券费、资金费率。如果你的优势在成本翻倍后就消失，那你根本没有优势。
 3. **只在你从未碰过的数据上测一次。** 留一份样本外数据；策略定稿后才看它。
 
-[`code/`](../code/README.md) 里的 13 个脚本默认都遵守这些规则：次根 K 线成交、每笔都计成本，并同时打印全样本**和**未触碰的最后 30% 留出样本的统计。
+[`code/`](../code/README.zh-CN.md) 里的 13 个脚本默认都遵守这些规则：次根 K 线成交、每笔都计成本，并同时打印全样本**和**未触碰的最后 30% 留出样本的统计。
 
 ## 让 Claude 当你的怀疑者
 
@@ -28,11 +28,11 @@
 - [backtest-skeptic Agent](https://quants.md/agents/backtest-skeptic/)：通过 / 修复 / 拒绝 的评审
 - [lookahead-bias-check 钩子](https://quants.md/hooks/lookahead-bias-check/)：标出可能泄露未来的代码
 
-它们如何配合，见 [Claude 工作流](../claude/workflows.md)。
+它们如何配合，见 [Claude 工作流](../claude/workflows.zh-CN.md)。
 
 ## 学习背后的统计
 
-- [面向交易者的统计](../foundations/statistics.md)：t 统计量、置信区间、多重检验
+- [面向交易者的统计](../foundations/statistics.zh-CN.md)：t 统计量、置信区间、多重检验
 - hft.md：[第 07 课 · 置信区间](https://hft.md/learn/confidence-intervals/) · [第 09 课 · 偏差–方差](https://hft.md/learn/bias-variance/) · [夏普比率](https://hft.md/formulas/risk/sharpe-ratio/) · [最大回撤](https://hft.md/formulas/risk/max-drawdown/)
 
 > [!TIP]
@@ -43,7 +43,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 用 Claude 做交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

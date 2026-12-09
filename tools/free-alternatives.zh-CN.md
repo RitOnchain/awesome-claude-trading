@@ -1,4 +1,4 @@
-<sub>[工具](README.md) · [English](free-alternatives.md)</sub>
+<sub>[工具](README.zh-CN.md) · [English](free-alternatives.md)</sub>
 
 # 💸 昂贵工具的免费替代品
 
@@ -23,10 +23,10 @@
 |---|---|
 | 学习 | 本仓库 + [hft.md](https://hft.md) |
 | 数据 | [yfinance](https://github.com/ranaroussi/yfinance)、[FRED](https://fred.stlouisfed.org/)、[Ken French 因子](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html)、[CCXT](https://github.com/ccxt/ccxt) |
-| 研究 | Python + pandas + [`code/`](../code/README.md) 里的脚本 |
-| AI 助手 | Claude，配合本仓库的[提示词](../claude/prompts.md) |
+| 研究 | Python + pandas + [`code/`](../code/README.zh-CN.md) 里的脚本 |
+| AI 助手 | Claude，配合本仓库的[提示词](../claude/prompts.zh-CN.md) |
 | Claude Code 工具 | [quants.md](https://quants.md/mcps/) 上的只读 MCP |
-| 模拟交易 | 券商模拟账户（如 Alpaca），见[券商](brokers-and-apis.md) |
+| 模拟交易 | 券商模拟账户（如 Alpaca），见[券商](brokers-and-apis.zh-CN.md) |
 | 日志 | 一个 CSV + [日志提示词](../claude/workflows.md#7-review--journal) |
 
 > [!TIP]
@@ -37,7 +37,7 @@
 
 <div align="center">
 
-**[🗺️ 学习地图](../learning-map/README.md)** · **[🏠 首页](../README.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 Claude 交易](../claude/README.md)**
+**[🗺️ 学习地图](../learning-map/README.zh-CN.md)** · **[🏠 首页](../README.zh-CN.md)** · **[📈 策略](../strategies/README.zh-CN.md)** · **[🤖 Claude 交易](../claude/README.zh-CN.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 
