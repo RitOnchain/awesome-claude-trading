@@ -2,6 +2,8 @@
 
 # ⚠️ The 12 backtesting pitfalls
 
+> [English](pitfalls.md) · [简体中文](pitfalls.zh-CN.md)
+
 Each one has made a strategy look brilliant on paper and lose money live. For each: **what it is**, **how to spot it**, **the fix**.
 
 ---

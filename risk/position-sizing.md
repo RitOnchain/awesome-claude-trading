@@ -2,6 +2,8 @@
 
 # 📐 Position sizing
 
+> [English](position-sizing.md) · [简体中文](position-sizing.zh-CN.md)
+
 Two traders with the same signals can end up with completely different results because of sizing alone.
 
 ## 1. Fixed-fractional (risk per trade)
