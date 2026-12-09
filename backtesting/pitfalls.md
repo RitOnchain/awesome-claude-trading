@@ -12,7 +12,7 @@ Each one has made a strategy look brilliant on paper and lose money live. For ea
 
 **Spot it:** suspiciously smooth equity curves; performance collapses when you add a one-day delay.
 
-**Fix:** shift signals by one bar (`weights.shift(1)`), compute every statistic with rolling/expanding windows, lag fundamentals by their reporting delay. The [lookahead-bias-check hook](https://quants.md/hooks/lookahead-bias-check/) on quants.md flags risky lines automatically in Claude Code.
+**Fix:** shift signals by one bar (`qtlib.backtest()` does this for you with `lag=1`, so don't shift the weights again), compute every statistic with rolling/expanding windows, lag fundamentals by their reporting delay. The [lookahead-bias-check hook](https://quants.md/hooks/lookahead-bias-check/) on quants.md flags risky lines automatically in Claude Code.
 
 ## 2. Survivorship bias
 
