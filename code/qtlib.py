@@ -80,11 +80,13 @@ def backtest(prices: pd.DataFrame, weights: pd.DataFrame, cost_bps: float = 10.0
 
     weights[t] is decided with information up to the close of day t.
     It is applied from day t+lag onward, so the first return it earns is t+lag -> t+lag+1.
+    lag=0 trades at the same close that produced the signal.
     cost_bps is charged on turnover (sum of absolute weight changes).
     """
     prices = prices.sort_index()
     weights = weights.reindex(prices.index).ffill().fillna(0.0)
-    held = weights.shift(lag).fillna(0.0)
+    # row t of asset_rets is the return t-1 -> t, so a trade at the close of t+lag first earns row t+lag+1
+    held = weights.shift(lag + 1).fillna(0.0)
     asset_rets = prices.pct_change().fillna(0.0)
     gross = (held * asset_rets).sum(axis=1)
     turnover = held.diff().abs().sum(axis=1).fillna(held.abs().sum(axis=1))
