@@ -21,8 +21,8 @@ Find two assets that normally move together (Coke and Pepsi, two gold miners, tw
 ## 📐 The rules
 
 1. Pick pairs by economic logic first, statistics second.
-2. Estimate the hedge ratio β by regressing log(A) on log(B) over a rolling window.
-3. Spread = log(A) − β·log(B); z-score it.
+2. Estimate the intercept α and hedge ratio β by regressing log(A) on log(B) over a rolling window.
+3. Spread = log(A) − α − β·log(B). Divide it by the standard deviation of the regression's residuals to get z.
 4. Enter at |z| > 2, exit at |z| < 0.5, and add a stop if the relationship breaks.
 
 ## 🗂️ Data you need

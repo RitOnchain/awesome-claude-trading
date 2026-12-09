@@ -20,7 +20,7 @@ Hold the index only from the last trading day of the month through the first few
 
 ## 📐 The rules
 
-1. Buy at the close two days before month-end (so you own the last day's return).
+1. Buy at the close of the second-to-last trading day of the month (so you own the last day's return).
 2. Sell at the close of the 3rd trading day of the new month.
 3. Otherwise hold cash or T-bills.
 

@@ -20,9 +20,13 @@ def main():
     y_t, x_t = a.tickers[:2]
     px = load_prices([y_t, x_t], a.start, a.end, a.synthetic)
     ly, lx = np.log(px[y_t]), np.log(px[x_t])
-    beta = ly.rolling(a.window).cov(lx) / lx.rolling(a.window).var()
-    spread = ly - beta * lx
-    z = (spread - spread.rolling(a.window).mean()) / spread.rolling(a.window).std()
+    roll_y, roll_x = ly.rolling(a.window), lx.rolling(a.window)
+    beta = roll_y.cov(lx) / roll_x.var()
+    alpha = roll_y.mean() - beta * roll_x.mean()
+    # Today's regression residual. Without alpha, small moves in beta times the log-price level swamp it.
+    spread = ly - alpha - beta * lx
+    resid_var = roll_y.var() - beta ** 2 * roll_x.var()          # residual variance in the same window
+    z = spread / np.sqrt(resid_var.where(resid_var > 0))
     pos = pd.Series(0.0, index=px.index)
     state = 0.0
     for t in px.index:
