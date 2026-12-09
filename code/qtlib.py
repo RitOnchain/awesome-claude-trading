@@ -66,7 +66,7 @@ def load_prices(tickers, start="2005-01-01", end=None, synthetic=False, with_ope
     if data.empty:
         raise SystemExit("No data downloaded. Check tickers/internet, or run with --synthetic.")
     close = data["Close"] if isinstance(data.columns, pd.MultiIndex) else data[["Close"]].rename(columns={"Close": tickers[0]})
-    close = close.dropna(how="all")
+    close = close.dropna(how="all").ffill(limit=5)      # bridge holidays and short gaps, not delistings
     if not with_open:
         return close
     open_ = data["Open"] if isinstance(data.columns, pd.MultiIndex) else data[["Open"]].rename(columns={"Open": tickers[0]})
@@ -87,7 +87,8 @@ def backtest(prices: pd.DataFrame, weights: pd.DataFrame, cost_bps: float = 10.0
     weights = weights.reindex(prices.index).ffill().fillna(0.0)
     # row t of asset_rets is the return t-1 -> t, so a trade at the close of t+lag first earns row t+lag+1
     held = weights.shift(lag + 1).fillna(0.0)
-    asset_rets = prices.pct_change().fillna(0.0)
+    # carry the last price over gaps so the move across a gap is not lost (pandas 3 no longer does this)
+    asset_rets = prices.ffill().pct_change(fill_method=None).fillna(0.0)
     gross = (held * asset_rets).sum(axis=1)
     turnover = held.diff().abs().sum(axis=1).fillna(held.abs().sum(axis=1))
     costs = turnover * cost_bps / 10_000
