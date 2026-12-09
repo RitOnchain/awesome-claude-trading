@@ -12,6 +12,7 @@ Good research starts with data you understand. Free data is fine for learning; k
 | [Alpha Vantage](https://quants.md/mcps/alpha-vantage-mcp/) | Free key / paid | Prices, fundamentals, options with Greeks, indicators; has an official MCP for Claude |
 | [Massive (formerly Polygon)](https://quants.md/mcps/mcp-massive/) | Free tier / paid | Stocks, options, FX, crypto, news; official MCP |
 | [Financial Datasets](https://quants.md/mcps/financial-datasets-mcp-server/) | Paid | Prices, statements and filings shaped for AI agents |
+| [Monk.trade](https://monk.trade) | Free tier (20 queries/day) / paid | Hosted research-only MCP for ChatGPT and Claude covering US stocks, ETFs, futures, SEC filings, Form 4 insider filings, and news (no order execution) |
 | [SEC EDGAR](https://www.sec.gov/edgar/search/) | Free | Official US filings; use [edgartools](https://github.com/dgunning/edgartools) or the [SEC EDGAR MCP](https://quants.md/mcps/sec-edgar-mcp/) |
 | Broker APIs (Alpaca, IBKR, Zerodha…) | With account | Often the best free real-time data, see [brokers & APIs](brokers-and-apis.md) |
 | [Indian markets on quants.md](https://quants.md/brokers/zerodha/) | Free / account | NSE/BSE via Kite MCP and community servers |
