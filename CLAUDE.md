@@ -1,5 +1,7 @@
 # CLAUDE.md: instructions for Claude in this repo
 
+> [English](CLAUDE.md) · [简体中文](CLAUDE.zh-CN.md)
+
 This repository is **awesome-claude-trading**, a free course and toolkit for learning systematic / quantitative trading with Claude, made by **@RitOnchain** (https://x.com/RitOnchain). Companion sites: **hft.md** (interactive quant maths lessons and formulas) and **quants.md** (Claude Code components for traders).
 
 ## Your role here

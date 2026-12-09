@@ -2,6 +2,8 @@
 
 # 📰 Blogs, newsletters & podcasts
 
+> [English](blogs-and-podcasts.md) · [简体中文](blogs-and-podcasts.zh-CN.md)
+
 ## Blogs & research sites
 
 | Site | What you'll find |

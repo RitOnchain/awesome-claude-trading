@@ -1,5 +1,7 @@
 # 🙌 Contributing
 
+> [English](CONTRIBUTING.md) · [简体中文](CONTRIBUTING.zh-CN.md)
+
 Thanks for helping make this the best free place to learn trading with Claude.
 
 ## Ways to help

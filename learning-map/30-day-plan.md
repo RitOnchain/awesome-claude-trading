@@ -1,5 +1,7 @@
 # 📅 The 30-Day Plan
 
+> [English](30-day-plan.md) · [简体中文](30-day-plan.zh-CN.md)
+
 One focused hour a day. Each day has **one thing to read or watch**, **one thing to do**, and usually **one Claude button** to learn faster. Tick the boxes as you go (fork the repo and edit this file, or copy it into your notes).
 
 > [!NOTE]

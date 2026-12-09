@@ -2,6 +2,8 @@
 
 # 📡 Data sources
 
+> [English](data-sources.md) · [简体中文](data-sources.zh-CN.md)
+
 Good research starts with data you understand. Free data is fine for learning; know its limits before trusting a result.
 
 ## Stocks & ETFs

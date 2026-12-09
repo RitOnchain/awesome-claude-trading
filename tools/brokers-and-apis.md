@@ -2,6 +2,8 @@
 
 # 🏦 Brokers & APIs for systematic traders
 
+> [English](brokers-and-apis.md) · [简体中文](brokers-and-apis.zh-CN.md)
+
 Choose a broker for its **API**, **paper trading**, **costs** and **the markets you need**. Then connect it to Claude Code only after setting up [guardrails](../claude/guardrails.md).
 
 | Venue | Markets | Paper trading | Claude Code tools |

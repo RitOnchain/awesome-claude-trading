@@ -2,6 +2,8 @@
 
 # 🎓 Courses & videos
 
+> [English](courses-and-videos.md) · [简体中文](courses-and-videos.zh-CN.md)
+
 ## Free, interactive
 
 - **[hft.md course](https://hft.md/learn/)**: 21 lessons from Bayes to HFT, each with 3D models, derivations, Python and a self-check. [Start at lesson 1](https://hft.md/learn/bayes/).
