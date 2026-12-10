@@ -5,7 +5,7 @@
 | Metric | Formula / meaning | Good to know | Learn |
 |---|---|---|---|
 | **CAGR** | (final / start)^(1/years) − 1 | Ignores risk. Never use alone | [Compound growth](https://hft.md/formulas/mental-math/compound-growth/) |
-| **Volatility** | std(daily returns) × √252 | The default risk unit | [Volatility scaling](https://hft.md/formulas/time-series/volatility-scaling/) |
+| **Volatility** | std(daily returns) × √252 (√365 for crypto, which trades every day) | The default risk unit | [Volatility scaling](https://hft.md/formulas/time-series/volatility-scaling/) |
 | **Sharpe ratio** | mean excess return / volatility (annualised) | 0.5 decent, 1.0 very good, > 2 suspicious for daily strategies | [Sharpe](https://hft.md/formulas/risk/sharpe-ratio/) |
 | **Sortino ratio** | like Sharpe but only downside volatility | Useful for skewed strategies | [Sortino](https://hft.md/formulas/risk/sortino-ratio/) |
 | **t-stat** | ≈ Sharpe × √years | < 2 = could easily be luck | [t-statistic](https://hft.md/formulas/statistics/t-statistic/) |
