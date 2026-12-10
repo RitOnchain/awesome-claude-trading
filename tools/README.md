@@ -14,7 +14,7 @@ A curated, opinionated list. Each entry gets one line on **when you'd use it**. 
 | ⭐ [backtesting.py](https://github.com/kernc/backtesting.py) | Python | You want a small, readable single-asset backtester; great first target for Claude-written strategies |
 | ⭐ [vectorbt](https://github.com/polakowo/vectorbt) | Python | You want to test thousands of parameter combos fast with pandas/NumPy/Numba |
 | [bt](https://github.com/pmorissette/bt) | Python | You think in portfolios and rebalancing “algos” rather than single trades |
-| [pysystemtrade](https://github.com/robcarver17/pysystemtrade) | Python | You want a full futures trend-following system in the style of Rob Carver's books |
+| [pysystemtrade](https://github.com/pst-group/pysystemtrade) | Python | You want a full futures trend-following system in the style of Rob Carver's books |
 | [Backtrader](https://github.com/mementum/backtrader) | Python | You need an event-driven classic with lots of tutorials (development has slowed) |
 | [Zipline (reloaded)](https://github.com/stefan-jansen/zipline-reloaded) | Python | You want the Quantopian-style pipeline API, maintained by the ML4T author |
 | [PyBroker](https://github.com/edtechre/pybroker) | Python | You want ML-driven strategies with walk-forward and bootstrap metrics built in |
@@ -66,7 +66,7 @@ A curated, opinionated list. Each entry gets one line on **when you'd use it**. 
 | Project | Lang | Use it when… |
 |---|---|---|
 | ⭐ [skfolio](https://github.com/skfolio/skfolio) | Python | Scikit-learn-style portfolio models with proper cross-validation |
-| [PyPortfolioOpt](https://github.com/robertmartin8/PyPortfolioOpt) | Python | Mean-variance, Black–Litterman, HRP in a few lines |
+| [PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt) | Python | Mean-variance, Black–Litterman, HRP in a few lines |
 | [Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) | Python | Dozens of risk measures (CVaR, drawdown) and risk-parity variants |
 
 ## Pricing & derivatives
@@ -74,7 +74,7 @@ A curated, opinionated list. Each entry gets one line on **when you'd use it**. 
 | Project | Lang | Use it when… |
 |---|---|---|
 | [QuantLib](https://github.com/lballabio/QuantLib) | C++ (Python bindings) | Industrial-grade pricing of bonds, swaps, options |
-| [FinancePy](https://github.com/domokane/FinancePy) | Python | Readable pricing and risk for fixed income, equity, FX, credit derivatives |
+| [FinancePy](https://github.com/FinancePy-Org/FinancePy) | Python | Readable pricing and risk for fixed income, equity, FX, credit derivatives |
 | [py_vollib](https://github.com/vollib/py_vollib) | Python | Fast Black–Scholes, implied vol and Greeks |
 
 ## Data access
@@ -82,7 +82,7 @@ A curated, opinionated list. Each entry gets one line on **when you'd use it**. 
 | Project | Lang | Use it when… |
 |---|---|---|
 | ⭐ [yfinance](https://github.com/ranaroussi/yfinance) | Python | Free daily/intraday prices from Yahoo (unofficial; fine for learning) |
-| [OpenBB](https://github.com/OpenBB-finance/OpenBB) | Python | One interface to dozens of data providers |
+| [OpenBB](https://github.com/openbq-org/OpenBB) | Python | One interface to dozens of data providers |
 | [pandas-datareader](https://github.com/pydata/pandas-datareader) | Python | FRED, Fama–French factors and other remote sources |
 | [edgartools](https://github.com/dgunning/edgartools) | Python | SEC filings, XBRL fundamentals, 13F, insider trades |
 | [AKShare](https://github.com/akfamily/akshare) | Python | Huge free catalogue, strongest on Chinese markets |
@@ -96,7 +96,7 @@ More: [data sources guide](data-sources.md)
 | Project | Lang | Use it when… |
 |---|---|---|
 | [scikit-learn](https://github.com/scikit-learn/scikit-learn) | Python | Linear models, trees, pipelines: start here |
-| [LightGBM](https://github.com/microsoft/LightGBM) / [XGBoost](https://github.com/dmlc/xgboost) | C++ / Python | Gradient boosting on tabular features |
+| [LightGBM](https://github.com/lightgbm-org/LightGBM) / [XGBoost](https://github.com/dmlc/xgboost) | C++ / Python | Gradient boosting on tabular features |
 | [PyTorch](https://github.com/pytorch/pytorch) | Python | Deep learning when you really need it |
 | [Machine Learning for Trading (code)](https://github.com/stefan-jansen/machine-learning-for-trading) | Python | Hundreds of notebooks accompanying the ML4T book |
 | [FinRL](https://github.com/AI4Finance-Foundation/FinRL) | Python | Reinforcement-learning trading experiments |
@@ -108,7 +108,7 @@ More: [data sources guide](data-sources.md)
 |---|---|---|
 | ⭐ [statsmodels](https://github.com/statsmodels/statsmodels) | Python | Regressions with t-stats, ADF tests, ARIMA, cointegration |
 | [arch](https://github.com/bashtage/arch) | Python | GARCH models, bootstraps, unit-root tests |
-| [Prophet](https://github.com/facebook/prophet) | Python | Business-style forecasting with seasonality (rarely useful for returns) |
+| [Prophet](https://github.com/meta/prophet) | Python | Business-style forecasting with seasonality (rarely useful for returns) |
 | [tsfresh](https://github.com/blue-yonder/tsfresh) | Python | Automatic time-series feature extraction |
 
 ## Storage & compute

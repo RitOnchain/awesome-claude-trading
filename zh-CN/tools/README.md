@@ -19,7 +19,7 @@
 | ⭐ [backtesting.py](https://github.com/kernc/backtesting.py) | Python | 你想要一个小巧易读的单资产回测器；非常适合作为 Claude 编写策略的第一个目标 |
 | ⭐ [vectorbt](https://github.com/polakowo/vectorbt) | Python | 你想用 pandas/NumPy/Numba 快速测试成千上万种参数组合 |
 | [bt](https://github.com/pmorissette/bt) | Python | 你以组合和调仓「算法」的方式思考，而不是单笔交易 |
-| [pysystemtrade](https://github.com/robcarver17/pysystemtrade) | Python | 你想要一套 Rob Carver 书中风格的完整期货趋势跟踪系统 |
+| [pysystemtrade](https://github.com/pst-group/pysystemtrade) | Python | 你想要一套 Rob Carver 书中风格的完整期货趋势跟踪系统 |
 | [Backtrader](https://github.com/mementum/backtrader) | Python | 你需要一个教程丰富的经典事件驱动框架（开发已放缓） |
 | [Zipline (reloaded)](https://github.com/stefan-jansen/zipline-reloaded) | Python | 你想要 Quantopian 风格的 pipeline API，由 ML4T 作者维护 |
 | [PyBroker](https://github.com/edtechre/pybroker) | Python | 你想要内置滚动前推和自助法指标的机器学习驱动策略 |
@@ -71,7 +71,7 @@
 | 项目 | 语言 | 适用场景 |
 |---|---|---|
 | ⭐ [skfolio](https://github.com/skfolio/skfolio) | Python | scikit-learn 风格、带正确交叉验证的组合模型 |
-| [PyPortfolioOpt](https://github.com/robertmartin8/PyPortfolioOpt) | Python | 几行代码实现均值–方差、Black–Litterman、HRP |
+| [PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt) | Python | 几行代码实现均值–方差、Black–Litterman、HRP |
 | [Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) | Python | 数十种风险度量（CVaR、回撤）和风险平价变体 |
 
 ## 定价与衍生品
@@ -79,7 +79,7 @@
 | 项目 | 语言 | 适用场景 |
 |---|---|---|
 | [QuantLib](https://github.com/lballabio/QuantLib) | C++（Python 绑定） | 工业级的债券、互换、期权定价 |
-| [FinancePy](https://github.com/domokane/FinancePy) | Python | 易读的固定收益、股票、外汇、信用衍生品定价与风险 |
+| [FinancePy](https://github.com/FinancePy-Org/FinancePy) | Python | 易读的固定收益、股票、外汇、信用衍生品定价与风险 |
 | [py_vollib](https://github.com/vollib/py_vollib) | Python | 快速计算 Black–Scholes、隐含波动率和希腊字母 |
 
 ## 数据获取
@@ -87,7 +87,7 @@
 | 项目 | 语言 | 适用场景 |
 |---|---|---|
 | ⭐ [yfinance](https://github.com/ranaroussi/yfinance) | Python | 来自 Yahoo 的免费日度/日内价格（非官方；学习足够用） |
-| [OpenBB](https://github.com/OpenBB-finance/OpenBB) | Python | 一个接口对接数十家数据提供商 |
+| [OpenBB](https://github.com/openbq-org/OpenBB) | Python | 一个接口对接数十家数据提供商 |
 | [pandas-datareader](https://github.com/pydata/pandas-datareader) | Python | FRED、Fama–French 因子和其他远程数据源 |
 | [edgartools](https://github.com/dgunning/edgartools) | Python | SEC 申报、XBRL 基本面、13F、内部人交易 |
 | [AKShare](https://github.com/akfamily/akshare) | Python | 庞大的免费数据目录，中国市场数据最强 |
@@ -101,7 +101,7 @@
 | 项目 | 语言 | 适用场景 |
 |---|---|---|
 | [scikit-learn](https://github.com/scikit-learn/scikit-learn) | Python | 线性模型、树模型、流水线：从这里开始 |
-| [LightGBM](https://github.com/microsoft/LightGBM) / [XGBoost](https://github.com/dmlc/xgboost) | C++ / Python | 表格特征上的梯度提升 |
+| [LightGBM](https://github.com/lightgbm-org/LightGBM) / [XGBoost](https://github.com/dmlc/xgboost) | C++ / Python | 表格特征上的梯度提升 |
 | [PyTorch](https://github.com/pytorch/pytorch) | Python | 真正需要时才用深度学习 |
 | [Machine Learning for Trading (code)](https://github.com/stefan-jansen/machine-learning-for-trading) | Python | ML4T 一书配套的数百个 notebook |
 | [FinRL](https://github.com/AI4Finance-Foundation/FinRL) | Python | 强化学习交易实验 |
@@ -113,7 +113,7 @@
 |---|---|---|
 | ⭐ [statsmodels](https://github.com/statsmodels/statsmodels) | Python | 带 t 统计量的回归、ADF 检验、ARIMA、协整 |
 | [arch](https://github.com/bashtage/arch) | Python | GARCH 模型、自助法、单位根检验 |
-| [Prophet](https://github.com/facebook/prophet) | Python | 带季节性的商业预测（对收益预测很少有用） |
+| [Prophet](https://github.com/meta/prophet) | Python | 带季节性的商业预测（对收益预测很少有用） |
 | [tsfresh](https://github.com/blue-yonder/tsfresh) | Python | 自动提取时间序列特征 |
 
 ## 存储与计算
