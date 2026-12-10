@@ -19,7 +19,7 @@
 | ⭐ [backtesting.py](https://github.com/kernc/backtesting.py) | Python | 小さくて読みやすい単一資産バックテスターが欲しい。Claude に戦略を書かせる最初のターゲットに最適 |
 | ⭐ [vectorbt](https://github.com/polakowo/vectorbt) | Python | pandas/NumPy/Numba で何千ものパラメータの組み合わせを高速に試したい |
 | [bt](https://github.com/pmorissette/bt) | Python | 個々の取引ではなく、ポートフォリオとリバランス「アルゴ」で考える |
-| [pysystemtrade](https://github.com/robcarver17/pysystemtrade) | Python | Rob Carver の本のスタイルの、完全な先物トレンドフォローシステムが欲しい |
+| [pysystemtrade](https://github.com/pst-group/pysystemtrade) | Python | Rob Carver の本のスタイルの、完全な先物トレンドフォローシステムが欲しい |
 | [Backtrader](https://github.com/mementum/backtrader) | Python | チュートリアルが豊富な定番のイベント駆動フレームワークが必要（開発は鈍化） |
 | [Zipline (reloaded)](https://github.com/stefan-jansen/zipline-reloaded) | Python | Quantopian 風の pipeline API が欲しい。ML4T の著者がメンテナンス |
 | [PyBroker](https://github.com/edtechre/pybroker) | Python | ウォークフォワードとブートストラップ指標を内蔵した機械学習ベースの戦略 |
@@ -71,7 +71,7 @@
 | プロジェクト | 言語 | 使いどき |
 |---|---|---|
 | ⭐ [skfolio](https://github.com/skfolio/skfolio) | Python | scikit-learn 流で、正しい交差検証付きのポートフォリオモデル |
-| [PyPortfolioOpt](https://github.com/robertmartin8/PyPortfolioOpt) | Python | 数行で平均分散、Black–Litterman、HRP |
+| [PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt) | Python | 数行で平均分散、Black–Litterman、HRP |
 | [Riskfolio-Lib](https://github.com/dcajasn/Riskfolio-Lib) | Python | 数十種類のリスク尺度（CVaR、ドローダウン）とリスクパリティの変種 |
 
 ## プライシングとデリバティブ
@@ -79,7 +79,7 @@
 | プロジェクト | 言語 | 使いどき |
 |---|---|---|
 | [QuantLib](https://github.com/lballabio/QuantLib) | C++（Python バインディング） | 実務レベルの債券、スワップ、オプションのプライシング |
-| [FinancePy](https://github.com/domokane/FinancePy) | Python | 読みやすい債券・株式・為替・クレジットデリバティブの評価とリスク |
+| [FinancePy](https://github.com/FinancePy-Org/FinancePy) | Python | 読みやすい債券・株式・為替・クレジットデリバティブの評価とリスク |
 | [py_vollib](https://github.com/vollib/py_vollib) | Python | Black–Scholes、インプライド・ボラティリティ、グリークスを高速に計算 |
 
 ## データ取得
@@ -87,7 +87,7 @@
 | プロジェクト | 言語 | 使いどき |
 |---|---|---|
 | ⭐ [yfinance](https://github.com/ranaroussi/yfinance) | Python | Yahoo からの無料の日次/日中価格（非公式。学習には十分） |
-| [OpenBB](https://github.com/OpenBB-finance/OpenBB) | Python | 1 つのインターフェースで数十のデータ提供元 |
+| [OpenBB](https://github.com/openbq-org/OpenBB) | Python | 1 つのインターフェースで数十のデータ提供元 |
 | [pandas-datareader](https://github.com/pydata/pandas-datareader) | Python | FRED、Fama–French ファクター、その他のリモートソース |
 | [edgartools](https://github.com/dgunning/edgartools) | Python | SEC 提出書類、XBRL ファンダメンタルズ、13F、インサイダー取引 |
 | [AKShare](https://github.com/akfamily/akshare) | Python | 巨大な無料データカタログ。中国市場データに最も強い |
@@ -101,7 +101,7 @@
 | プロジェクト | 言語 | 使いどき |
 |---|---|---|
 | [scikit-learn](https://github.com/scikit-learn/scikit-learn) | Python | 線形モデル、木モデル、パイプライン：ここから始める |
-| [LightGBM](https://github.com/microsoft/LightGBM) / [XGBoost](https://github.com/dmlc/xgboost) | C++ / Python | 表形式の特徴量に対する勾配ブースティング |
+| [LightGBM](https://github.com/lightgbm-org/LightGBM) / [XGBoost](https://github.com/dmlc/xgboost) | C++ / Python | 表形式の特徴量に対する勾配ブースティング |
 | [PyTorch](https://github.com/pytorch/pytorch) | Python | 本当に必要なときだけディープラーニング |
 | [Machine Learning for Trading (code)](https://github.com/stefan-jansen/machine-learning-for-trading) | Python | 書籍 ML4T に付属する数百のノートブック |
 | [FinRL](https://github.com/AI4Finance-Foundation/FinRL) | Python | 強化学習によるトレーディング実験 |
@@ -113,7 +113,7 @@
 |---|---|---|
 | ⭐ [statsmodels](https://github.com/statsmodels/statsmodels) | Python | t 値付きの回帰、ADF 検定、ARIMA、共和分 |
 | [arch](https://github.com/bashtage/arch) | Python | GARCH モデル、ブートストラップ、単位根検定 |
-| [Prophet](https://github.com/facebook/prophet) | Python | 季節性のあるビジネス予測（リターン予測にはほとんど役立たない） |
+| [Prophet](https://github.com/meta/prophet) | Python | 季節性のあるビジネス予測（リターン予測にはほとんど役立たない） |
 | [tsfresh](https://github.com/blue-yonder/tsfresh) | Python | 時系列特徴量の自動抽出 |
 
 ## 保存と計算
