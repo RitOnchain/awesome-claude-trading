@@ -52,3 +52,4 @@ All 24 venues with their MCP servers and skills: **[quants.md/brokers](https://q
 <sub>🌐 English · [简体中文](../zh-CN/tools/brokers-and-apis.md) · [日本語](../ja/tools/brokers-and-apis.md)</sub>
 
 </div>
+- **[OLEG x402 Tools](https://github.com/foredstudio/oleg-x402-tools)** — Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`) and 366 pay-per-call Base/Polygon USDC (x402 v2.53) verification, DNS/TLS, GitHub release/repo health, webhook, and DeFi/Solidity audit APIs with free `sample_*` previews.
