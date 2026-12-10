@@ -10,7 +10,7 @@
 | 指標 | 数式 / 意味 | 知っておくこと | 学ぶ |
 |---|---|---|---|
 | **CAGR（年率成長率）** | (最終 / 開始)^(1/年数) − 1 | リスクを無視している。単独で使わない | [複利成長](https://hft.md/formulas/mental-math/compound-growth/) |
-| **ボラティリティ** | 日次リターンの標準偏差 × √252 | リスクの標準的な単位 | [ボラティリティのスケーリング](https://hft.md/formulas/time-series/volatility-scaling/) |
+| **ボラティリティ** | 日次リターンの標準偏差 × √252（暗号資産は毎日取引されるため √365） | リスクの標準的な単位 | [ボラティリティのスケーリング](https://hft.md/formulas/time-series/volatility-scaling/) |
 | **シャープレシオ** | 平均超過リターン / ボラティリティ（年率） | 0.5 でまずまず、1.0 でとても良い、日次戦略で 2 超は要注意 | [シャープ](https://hft.md/formulas/risk/sharpe-ratio/) |
 | **ソルティノレシオ** | シャープに似ているが下方ボラティリティだけを使う | 歪んだ分布の戦略に有用 | [ソルティノ](https://hft.md/formulas/risk/sortino-ratio/) |
 | **t 統計量** | ≈ シャープ × √年数 | 2 未満 = 運の可能性が十分ある | [t 統計量](https://hft.md/formulas/statistics/t-statistic/) |

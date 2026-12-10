@@ -10,7 +10,7 @@
 | 指标 | 公式 / 含义 | 须知 | 学习 |
 |---|---|---|---|
 | **年化收益（CAGR）** | (期末 / 期初)^(1/年数) − 1 | 忽略了风险。永远不要单独使用 | [复利增长](https://hft.md/formulas/mental-math/compound-growth/) |
-| **波动率** | 日收益标准差 × √252 | 默认的风险单位 | [波动率缩放](https://hft.md/formulas/time-series/volatility-scaling/) |
+| **波动率** | 日收益标准差 × √252（加密货币每天都交易，用 √365） | 默认的风险单位 | [波动率缩放](https://hft.md/formulas/time-series/volatility-scaling/) |
 | **夏普比率** | 平均超额收益 / 波动率（年化） | 0.5 不错，1.0 很好，日频策略 > 2 值得怀疑 | [夏普](https://hft.md/formulas/risk/sharpe-ratio/) |
 | **索提诺比率** | 类似夏普，但只用下行波动率 | 对偏态策略有用 | [索提诺](https://hft.md/formulas/risk/sortino-ratio/) |
 | **t 统计量** | ≈ 夏普 × √年数 | < 2 = 很可能只是运气 | [t 统计量](https://hft.md/formulas/statistics/t-statistic/) |
