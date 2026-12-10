@@ -54,6 +54,7 @@
 | [DefiLlama](https://defillama.com/) | TVL、利回り、手数料、ステーブルコイン。[Claude 向けスキル](https://quants.md/skills/defillama-skills/) |
 | [Bitquery](https://quants.md/mcps/bitquery-mcp/) | オンチェーン取引の分析 |
 | [0xArchive](https://quants.md/mcps/0xarchive-mcp/) | Hyperliquid と Lighter の過去の板、約定、資金調達率 |
+| [OursMeme](https://github.com/muranwirebaugh-cmyk/ours-mcp) | キー不要のホスト型 MCP（48 個の参照・未署名トランザクションツール + 50 個の制限付きセッションツール）。BNB Chain テストネット上の 11 種の Pyth リアルタイム無期限先物（BTC、ETH、24/7 金 XAU、銀 XAG、BNB、SOL）、建玉偏り、時間資金調達率を取得可能 |
 
 何を測る価値があるかは[オンチェーンデータ](../onchain/onchain-data.md)を参照。
 
