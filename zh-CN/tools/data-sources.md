@@ -54,6 +54,7 @@
 | [DefiLlama](https://defillama.com/) | TVL、收益率、费用、稳定币；[面向 Claude 的技能](https://quants.md/skills/defillama-skills/) |
 | [Bitquery](https://quants.md/mcps/bitquery-mcp/) | 链上交易分析 |
 | [0xArchive](https://quants.md/mcps/0xarchive-mcp/) | Hyperliquid 和 Lighter 的历史订单簿、成交和资金费率 |
+| [OursMeme](https://github.com/muranwirebaugh-cmyk/ours-mcp) | 免密钥托管 MCP（48 个读取/未签名交易工具 + 50 个受限子账户工具），提供 BNB Chain 测试网 11 个 Pyth 实时永续合约（BTC、ETH、7×24 黄金 XAU、白银 XAG、BNB、SOL）、多空持仓偏斜与小时资金费率数据 |
 
 值得衡量什么，见[链上数据](../onchain/onchain-data.md)。
 

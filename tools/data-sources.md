@@ -49,6 +49,7 @@ Good research starts with data you understand. Free data is fine for learning; k
 | [DefiLlama](https://defillama.com/) | TVL, yields, fees, stablecoins; [skills for Claude](https://quants.md/skills/defillama-skills/) |
 | [Bitquery](https://quants.md/mcps/bitquery-mcp/) | On-chain trading analytics |
 | [0xArchive](https://quants.md/mcps/0xarchive-mcp/) | Historical Hyperliquid & Lighter order books, trades, funding |
+| [OursMeme](https://github.com/muranwirebaugh-cmyk/ours-mcp) | Keyless hosted MCP (48 read/calldata tools + 50 bounded session tools) for 11 live Pyth perpetual feeds (BTC, ETH, 24/7 Gold XAU, Silver XAG, BNB, SOL), OI skew, and hourly funding rates on BNB Chain Testnet |
 
 See [on-chain data](../onchain/onchain-data.md) for what's worth measuring.
 
