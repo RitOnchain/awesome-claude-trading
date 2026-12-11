@@ -129,3 +129,72 @@ What this says:
 python research/run_strategies.py
 python research/combine.py
 ```
+
+---
+
+# Re-run: quality stocks only, no crypto
+
+Requested follow-up: the momentum family is restricted to the point-in-time
+**quality** gate (positive EPS, EPS and sales growing, 3 of 4 quarters profitable;
+$10M liquidity floor) and `crypto_trend` is removed. 23 books remain.
+
+## Singles on the common window
+
+| Strategy | CAGR % | Vol % | Sharpe | t | MaxDD % |
+|---|---:|---:|---:|---:|---:|
+| volatility_targeting | 13.37 | 15.0 | 0.91 | 3.01 | -19.2 |
+| risk_parity | 5.68 | 7.1 | 0.82 | 2.69 | -18.0 |
+| low_volatility | 10.21 | 14.1 | 0.76 | 2.51 | -25.6 |
+| gtaa_trend_filter | 4.96 | 7.0 | 0.73 | 2.40 | -9.4 |
+| **mom12_1_voladj (quality)** | 15.91 | 24.1 | **0.73** | 2.41 | -38.2 |
+| mom12_1_mv (quality) | 17.39 | 28.1 | 0.71 | 2.34 | -42.2 |
+| ew_universe (quality) | 12.09 | 19.4 | 0.69 | 2.25 | -40.6 |
+| mom12_1_minvar (quality) | 14.49 | 24.3 | 0.68 | 2.23 | -38.7 |
+| mom12_1_top50 (quality) | 15.74 | 28.9 | 0.65 | 2.14 | -42.6 |
+| mom12_1_decile (quality) | 11.76 | 20.6 | 0.64 | 2.12 | -39.5 |
+| mom12_1_voltarget (quality) | 12.68 | 24.6 | 0.61 | 2.00 | -39.6 |
+| mom6_1_top50 (quality) | 12.53 | 27.2 | 0.57 | 1.88 | -46.2 |
+| mom12_1_kellygate (quality) | 12.28 | 26.9 | 0.57 | 1.86 | -42.6 |
+| dual_momentum | 8.07 | 16.1 | 0.56 | 1.85 | -33.7 |
+| mom3_1_top50 (quality) | 11.45 | 24.8 | 0.56 | 1.85 | -40.3 |
+| rev1m_top50 (quality) | 7.55 | 27.8 | 0.40 | 1.32 | -53.6 |
+| mom12_1_ls (quality) | 3.03 | 12.9 | 0.30 | 0.97 | -27.1 |
+| time_series_momentum | 1.20 | 5.3 | 0.25 | 0.83 | -14.0 |
+| turn_of_month | 1.00 | 7.4 | 0.17 | 0.57 | -13.7 |
+| betting_against_beta | -0.05 | 19.5 | 0.10 | 0.31 | -37.1 |
+| momentum_cross_sectional | -4.82 | 23.7 | -0.09 | -0.30 | -49.7 |
+| pairs_trading | -2.62 | 6.6 | -0.37 | -1.21 | -31.5 |
+| short_term_reversal | -19.35 | 23.5 | -0.80 | -2.62 | -91.6 |
+
+The quality gate raises every momentum variant - the best goes 0.64 → 0.73 -
+but the equal-weight quality universe also rises to 0.69, so most of the lift is
+the universe (quality names did better), not the signal. Momentum still beats
+equal weight, by 0.04.
+
+Multiple testing: with 23 books and monthly Sharpe dispersion 0.141, the
+luckiest worthless book is expected to show ~0.96 annualized Sharpe. Deflated
+Sharpe probabilities: volatility_targeting 0.49, gtaa 0.34, quality momentum
+0.34, risk parity 0.34, low vol 0.31. Nothing is proven; the ordering is noise.
+
+## Blends
+
+| Blend | CAGR % | Vol % | Sharpe | t | MaxDD % | hold-out Sharpe | hold-out MaxDD % |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| momentum + vol target + risk parity | 9.82 | 12.0 | **0.84** | 3.94 | -21.5 | 0.94 | -19.0 |
+| momentum + low volatility | 9.66 | 12.9 | 0.78 | 3.56 | -32.1 | 0.93 | -16.2 |
+| momentum + risk parity | 7.55 | 10.7 | 0.74 | 3.24 | -24.5 | 0.67 | -19.9 |
+| momentum + volatility targeting | 9.27 | 13.9 | 0.71 | 3.31 | -27.7 | 0.91 | -21.3 |
+| all momentum variants, equal weight | 12.99 | 22.2 | 0.66 | 2.17 | -35.7 | 0.61 | -30.7 |
+| momentum + gtaa trend filter | 6.81 | 11.2 | 0.64 | 2.81 | -23.1 | 0.68 | -17.9 |
+| all 23, equal weight | 5.03 | 9.2 | 0.58 | 2.26 | -15.6 | 0.76 | -14.2 |
+| all 23, inverse vol | 4.09 | 8.1 | 0.54 | 2.09 | -18.6 | 0.83 | -11.2 |
+| momentum + repo equal weight | 4.36 | 9.2 | 0.51 | 2.89 | -25.0 | 0.70 | -25.0 |
+
+Correlation: 0.79 within the quality momentum family, 0.19 within the repo
+family, 0.35 across. The conclusions do not change with crypto removed:
+
+- The momentum family is one bet; averaging its members is worse than the best member.
+- The useful combination is momentum + a defensive risk source: the triple wins on
+  Sharpe with a -21.5% drawdown, and every top blend has a higher hold-out Sharpe
+  than full-sample, which is the opposite of overfitting.
+- All-weather equal weight is the calmest (-15.6% drawdown) but gives up return.

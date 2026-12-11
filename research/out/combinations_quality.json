@@ -1,0 +1,1077 @@
+{
+  "inputs": {
+    "repo": [
+      "betting_against_beta",
+      "dual_momentum",
+      "gtaa_trend_filter",
+      "low_volatility",
+      "momentum_cross_sectional",
+      "pairs_trading",
+      "risk_parity",
+      "short_term_reversal",
+      "time_series_momentum",
+      "turn_of_month",
+      "volatility_targeting"
+    ],
+    "qt": [
+      "mom12_1_top50",
+      "mom12_1_decile",
+      "mom6_1_top50",
+      "mom3_1_top50",
+      "mom12_1_voladj",
+      "mom12_1_minvar",
+      "mom12_1_mv",
+      "mom12_1_ls",
+      "rev1m_top50",
+      "ew_universe",
+      "mom12_1_voltarget",
+      "mom12_1_kellygate"
+    ]
+  },
+  "singles": {
+    "betting_against_beta": {
+      "full": {
+        "years": 20.8,
+        "CAGR %": 1.49,
+        "Vol %": 17.31,
+        "Sharpe": 0.17,
+        "t-stat": 0.78,
+        "MaxDD %": -44.58,
+        "Hit rate %": 50.9
+      },
+      "holdout": {
+        "years": 6.2,
+        "CAGR %": 0.52,
+        "Vol %": 21.48,
+        "Sharpe": 0.13,
+        "t-stat": 0.33,
+        "MaxDD %": -25.51,
+        "Hit rate %": 49.1
+      },
+      "holdout_start": "2020-09-04"
+    },
+    "dual_momentum": {
+      "full": {
+        "years": 17.9,
+        "CAGR %": 7.23,
+        "Vol %": 16.1,
+        "Sharpe": 0.51,
+        "t-stat": 2.18,
+        "MaxDD %": -33.72,
+        "Hit rate %": 54.0
+      },
+      "holdout": {
+        "years": 5.4,
+        "CAGR %": 5.58,
+        "Vol %": 15.34,
+        "Sharpe": 0.43,
+        "t-stat": 1.0,
+        "MaxDD %": -25.81,
+        "Hit rate %": 52.5
+      },
+      "holdout_start": "2021-07-22"
+    },
+    "gtaa_trend_filter": {
+      "full": {
+        "years": 19.1,
+        "CAGR %": 4.18,
+        "Vol %": 8.06,
+        "Sharpe": 0.55,
+        "t-stat": 2.4,
+        "MaxDD %": -17.09,
+        "Hit rate %": 54.1
+      },
+      "holdout": {
+        "years": 5.7,
+        "CAGR %": 4.59,
+        "Vol %": 7.55,
+        "Sharpe": 0.63,
+        "t-stat": 1.51,
+        "MaxDD %": -9.37,
+        "Hit rate %": 52.8
+      },
+      "holdout_start": "2021-03-17"
+    },
+    "low_volatility": {
+      "full": {
+        "years": 20.8,
+        "CAGR %": 10.41,
+        "Vol %": 14.34,
+        "Sharpe": 0.76,
+        "t-stat": 3.48,
+        "MaxDD %": -36.53,
+        "Hit rate %": 54.1
+      },
+      "holdout": {
+        "years": 6.2,
+        "CAGR %": 8.72,
+        "Vol %": 12.54,
+        "Sharpe": 0.73,
+        "t-stat": 1.82,
+        "MaxDD %": -15.37,
+        "Hit rate %": 52.6
+      },
+      "holdout_start": "2020-09-04"
+    },
+    "momentum_cross_sectional": {
+      "full": {
+        "years": 20.8,
+        "CAGR %": -6.15,
+        "Vol %": 24.68,
+        "Sharpe": -0.13,
+        "t-stat": -0.61,
+        "MaxDD %": -86.23,
+        "Hit rate %": 51.0
+      },
+      "holdout": {
+        "years": 6.2,
+        "CAGR %": -4.48,
+        "Vol %": 25.01,
+        "Sharpe": -0.06,
+        "t-stat": -0.14,
+        "MaxDD %": -42.33,
+        "Hit rate %": 52.1
+      },
+      "holdout_start": "2020-09-04"
+    },
+    "pairs_trading": {
+      "full": {
+        "years": 15.8,
+        "CAGR %": -2.56,
+        "Vol %": 6.31,
+        "Sharpe": -0.38,
+        "t-stat": -1.51,
+        "MaxDD %": -34.18,
+        "Hit rate %": 18.4
+      },
+      "holdout": {
+        "years": 4.8,
+        "CAGR %": -2.21,
+        "Vol %": 7.8,
+        "Sharpe": -0.25,
+        "t-stat": -0.54,
+        "MaxDD %": -14.52,
+        "Hit rate %": 20.8
+      },
+      "holdout_start": "2022-03-08"
+    },
+    "risk_parity": {
+      "full": {
+        "years": 19.3,
+        "CAGR %": 5.72,
+        "Vol %": 7.08,
+        "Sharpe": 0.82,
+        "t-stat": 3.61,
+        "MaxDD %": -17.98,
+        "Hit rate %": 54.0
+      },
+      "holdout": {
+        "years": 5.8,
+        "CAGR %": 4.52,
+        "Vol %": 7.95,
+        "Sharpe": 0.6,
+        "t-stat": 1.44,
+        "MaxDD %": -17.98,
+        "Hit rate %": 53.2
+      },
+      "holdout_start": "2021-02-18"
+    },
+    "short_term_reversal": {
+      "full": {
+        "years": 14.9,
+        "CAGR %": -15.49,
+        "Vol %": 21.4,
+        "Sharpe": -0.68,
+        "t-stat": -2.62,
+        "MaxDD %": -92.75,
+        "Hit rate %": 47.6
+      },
+      "holdout": {
+        "years": 4.5,
+        "CAGR %": -23.5,
+        "Vol %": 26.7,
+        "Sharpe": -0.87,
+        "t-stat": -1.84,
+        "MaxDD %": -77.24,
+        "Hit rate %": 48.3
+      },
+      "holdout_start": "2022-06-21"
+    },
+    "time_series_momentum": {
+      "full": {
+        "years": 17.9,
+        "CAGR %": 1.58,
+        "Vol %": 5.18,
+        "Sharpe": 0.33,
+        "t-stat": 1.39,
+        "MaxDD %": -13.98,
+        "Hit rate %": 53.5
+      },
+      "holdout": {
+        "years": 5.4,
+        "CAGR %": 3.35,
+        "Vol %": 5.38,
+        "Sharpe": 0.64,
+        "t-stat": 1.48,
+        "MaxDD %": -8.02,
+        "Hit rate %": 54.7
+      },
+      "holdout_start": "2021-07-22"
+    },
+    "turn_of_month": {
+      "full": {
+        "years": 31.9,
+        "CAGR %": 1.42,
+        "Vol %": 8.07,
+        "Sharpe": 0.22,
+        "t-stat": 1.21,
+        "MaxDD %": -21.41,
+        "Hit rate %": 10.2
+      },
+      "holdout": {
+        "years": 9.6,
+        "CAGR %": 1.36,
+        "Vol %": 7.69,
+        "Sharpe": 0.21,
+        "t-stat": 0.66,
+        "MaxDD %": -13.72,
+        "Hit rate %": 10.6
+      },
+      "holdout_start": "2017-05-10"
+    },
+    "volatility_targeting": {
+      "full": {
+        "years": 21.9,
+        "CAGR %": 10.3,
+        "Vol %": 15.07,
+        "Sharpe": 0.73,
+        "t-stat": 3.4,
+        "MaxDD %": -35.75,
+        "Hit rate %": 54.9
+      },
+      "holdout": {
+        "years": 6.6,
+        "CAGR %": 13.02,
+        "Vol %": 15.55,
+        "Sharpe": 0.87,
+        "t-stat": 2.22,
+        "MaxDD %": -19.17,
+        "Hit rate %": 54.5
+      },
+      "holdout_start": "2020-05-12"
+    },
+    "mom12_1_top50": {
+      "full": {
+        "years": 10.8,
+        "CAGR %": 15.74,
+        "Vol %": 28.9,
+        "Sharpe": 0.65,
+        "t-stat": 2.14,
+        "MaxDD %": -42.57,
+        "Hit rate %": 55.6
+      },
+      "holdout": {
+        "years": 3.2,
+        "CAGR %": 17.42,
+        "Vol %": 34.78,
+        "Sharpe": 0.64,
+        "t-stat": 1.15,
+        "MaxDD %": -42.57,
+        "Hit rate %": 56.0
+      },
+      "holdout_start": "2023-08-28"
+    },
+    "mom12_1_decile": {
+      "full": {
+        "years": 10.8,
+        "CAGR %": 11.76,
+        "Vol %": 20.55,
+        "Sharpe": 0.64,
+        "t-stat": 2.12,
+        "MaxDD %": -39.49,
+        "Hit rate %": 54.6
+      },
+      "holdout": {
+        "years": 3.2,
+        "CAGR %": 13.54,
+        "Vol %": 20.19,
+        "Sharpe": 0.73,
+        "t-stat": 1.32,
+        "MaxDD %": -22.67,
+        "Hit rate %": 54.5
+      },
+      "holdout_start": "2023-08-28"
+    },
+    "mom6_1_top50": {
+      "full": {
+        "years": 10.8,
+        "CAGR %": 12.53,
+        "Vol %": 27.22,
+        "Sharpe": 0.57,
+        "t-stat": 1.88,
+        "MaxDD %": -46.25,
+        "Hit rate %": 55.3
+      },
+      "holdout": {
+        "years": 3.2,
+        "CAGR %": 10.61,
+        "Vol %": 31.66,
+        "Sharpe": 0.48,
+        "t-stat": 0.86,
+        "MaxDD %": -40.46,
+        "Hit rate %": 56.1
+      },
+      "holdout_start": "2023-08-28"
+    },
+    "mom3_1_top50": {
+      "full": {
+        "years": 10.8,
+        "CAGR %": 11.45,
+        "Vol %": 24.82,
+        "Sharpe": 0.56,
+        "t-stat": 1.85,
+        "MaxDD %": -40.26,
+        "Hit rate %": 54.2
+      },
+      "holdout": {
+        "years": 3.2,
+        "CAGR %": 6.99,
+        "Vol %": 27.28,
+        "Sharpe": 0.38,
+        "t-stat": 0.69,
+        "MaxDD %": -33.21,
+        "Hit rate %": 53.9
+      },
+      "holdout_start": "2023-08-28"
+    },
+    "mom12_1_voladj": {
+      "full": {
+        "years": 10.8,
+        "CAGR %": 15.91,
+        "Vol %": 24.12,
+        "Sharpe": 0.73,
+        "t-stat": 2.41,
+        "MaxDD %": -38.22,
+        "Hit rate %": 55.8
+      },
+      "holdout": {
+        "years": 3.2,
+        "CAGR %": 21.81,
+        "Vol %": 27.05,
+        "Sharpe": 0.87,
+        "t-stat": 1.56,
+        "MaxDD %": -27.04,
+        "Hit rate %": 55.3
+      },
+      "holdout_start": "2023-08-28"
+    },
+    "mom12_1_minvar": {
+      "full": {
+        "years": 10.8,
+        "CAGR %": 14.49,
+        "Vol %": 24.29,
+        "Sharpe": 0.68,
+        "t-stat": 2.23,
+        "MaxDD %": -38.71,
+        "Hit rate %": 55.1
+      },
+      "holdout": {
+        "years": 3.2,
+        "CAGR %": 20.58,
+        "Vol %": 27.86,
+        "Sharpe": 0.81,
+        "t-stat": 1.46,
+        "MaxDD %": -34.22,
+        "Hit rate %": 55.1
+      },
+      "holdout_start": "2023-08-28"
+    },
+    "mom12_1_mv": {
+      "full": {
+        "years": 10.8,
+        "CAGR %": 17.39,
+        "Vol %": 28.12,
+        "Sharpe": 0.71,
+        "t-stat": 2.34,
+        "MaxDD %": -42.2,
+        "Hit rate %": 55.2
+      },
+      "holdout": {
+        "years": 3.2,
+        "CAGR %": 25.67,
+        "Vol %": 33.02,
+        "Sharpe": 0.86,
+        "t-stat": 1.55,
+        "MaxDD %": -37.12,
+        "Hit rate %": 55.7
+      },
+      "holdout_start": "2023-08-28"
+    },
+    "mom12_1_ls": {
+      "full": {
+        "years": 10.8,
+        "CAGR %": 3.03,
+        "Vol %": 12.89,
+        "Sharpe": 0.3,
+        "t-stat": 0.97,
+        "MaxDD %": -27.06,
+        "Hit rate %": 54.4
+      },
+      "holdout": {
+        "years": 3.2,
+        "CAGR %": 3.2,
+        "Vol %": 16.08,
+        "Sharpe": 0.28,
+        "t-stat": 0.5,
+        "MaxDD %": -27.06,
+        "Hit rate %": 55.4
+      },
+      "holdout_start": "2023-08-28"
+    },
+    "rev1m_top50": {
+      "full": {
+        "years": 10.8,
+        "CAGR %": 7.55,
+        "Vol %": 27.75,
+        "Sharpe": 0.4,
+        "t-stat": 1.32,
+        "MaxDD %": -53.64,
+        "Hit rate %": 52.3
+      },
+      "holdout": {
+        "years": 3.2,
+        "CAGR %": -0.4,
+        "Vol %": 27.68,
+        "Sharpe": 0.12,
+        "t-stat": 0.22,
+        "MaxDD %": -28.7,
+        "Hit rate %": 52.1
+      },
+      "holdout_start": "2023-08-28"
+    },
+    "ew_universe": {
+      "full": {
+        "years": 10.8,
+        "CAGR %": 12.09,
+        "Vol %": 19.43,
+        "Sharpe": 0.69,
+        "t-stat": 2.25,
+        "MaxDD %": -40.62,
+        "Hit rate %": 54.3
+      },
+      "holdout": {
+        "years": 3.2,
+        "CAGR %": 13.64,
+        "Vol %": 15.73,
+        "Sharpe": 0.89,
+        "t-stat": 1.61,
+        "MaxDD %": -19.43,
+        "Hit rate %": 53.8
+      },
+      "holdout_start": "2023-08-28"
+    },
+    "mom12_1_voltarget": {
+      "full": {
+        "years": 10.8,
+        "CAGR %": 12.68,
+        "Vol %": 24.6,
+        "Sharpe": 0.61,
+        "t-stat": 2.0,
+        "MaxDD %": -39.59,
+        "Hit rate %": 55.6
+      },
+      "holdout": {
+        "years": 3.2,
+        "CAGR %": 12.08,
+        "Vol %": 32.7,
+        "Sharpe": 0.51,
+        "t-stat": 0.92,
+        "MaxDD %": -39.59,
+        "Hit rate %": 56.0
+      },
+      "holdout_start": "2023-08-28"
+    },
+    "mom12_1_kellygate": {
+      "full": {
+        "years": 10.8,
+        "CAGR %": 12.28,
+        "Vol %": 26.9,
+        "Sharpe": 0.57,
+        "t-stat": 1.86,
+        "MaxDD %": -42.57,
+        "Hit rate %": 54.0
+      },
+      "holdout": {
+        "years": 3.2,
+        "CAGR %": 13.01,
+        "Vol %": 34.59,
+        "Sharpe": 0.53,
+        "t-stat": 0.95,
+        "MaxDD %": -42.57,
+        "Hit rate %": 54.3
+      },
+      "holdout_start": "2023-08-28"
+    }
+  },
+  "cross_window": {
+    "start": "2016-02-01",
+    "n_streams": 23
+  },
+  "blends": {
+    "repo:ew": {
+      "full": {
+        "years": 36.2,
+        "CAGR %": 2.73,
+        "Vol %": 6.69,
+        "Sharpe": 0.44,
+        "t-stat": 2.62,
+        "MaxDD %": -21.05,
+        "Hit rate %": 31.0
+      },
+      "holdout": {
+        "years": 10.9,
+        "CAGR %": 1.95,
+        "Vol %": 4.6,
+        "Sharpe": 0.44,
+        "t-stat": 1.46,
+        "MaxDD %": -6.31,
+        "Hit rate %": 25.7
+      },
+      "holdout_start": "2019-06-11"
+    },
+    "repo:inv_vol": {
+      "full": {
+        "years": 36.2,
+        "CAGR %": 2.72,
+        "Vol %": 6.26,
+        "Sharpe": 0.46,
+        "t-stat": 2.77,
+        "MaxDD %": -19.36,
+        "Hit rate %": 35.6
+      },
+      "holdout": {
+        "years": 10.9,
+        "CAGR %": 1.79,
+        "Vol %": 4.82,
+        "Sharpe": 0.39,
+        "t-stat": 1.29,
+        "MaxDD %": -8.66,
+        "Hit rate %": 37.8
+      },
+      "holdout_start": "2019-06-11"
+    },
+    "repo:top_sharpe-top3": {
+      "full": {
+        "years": 36.2,
+        "CAGR %": 3.65,
+        "Vol %": 9.19,
+        "Sharpe": 0.44,
+        "t-stat": 2.63,
+        "MaxDD %": -31.32,
+        "Hit rate %": 35.2
+      },
+      "holdout": {
+        "years": 10.9,
+        "CAGR %": 1.98,
+        "Vol %": 9.11,
+        "Sharpe": 0.26,
+        "t-stat": 0.86,
+        "MaxDD %": -23.31,
+        "Hit rate %": 37.3
+      },
+      "holdout_start": "2019-06-11"
+    },
+    "qt:ew": {
+      "full": {
+        "years": 10.7,
+        "CAGR %": 12.99,
+        "Vol %": 22.16,
+        "Sharpe": 0.66,
+        "t-stat": 2.17,
+        "MaxDD %": -35.7,
+        "Hit rate %": 55.4
+      },
+      "holdout": {
+        "years": 3.2,
+        "CAGR %": 13.05,
+        "Vol %": 25.49,
+        "Sharpe": 0.61,
+        "t-stat": 1.09,
+        "MaxDD %": -30.71,
+        "Hit rate %": 55.4
+      },
+      "holdout_start": "2023-09-06"
+    },
+    "qt:inv_vol": {
+      "full": {
+        "years": 10.7,
+        "CAGR %": 11.78,
+        "Vol %": 19.83,
+        "Sharpe": 0.66,
+        "t-stat": 2.17,
+        "MaxDD %": -32.44,
+        "Hit rate %": 55.5
+      },
+      "holdout": {
+        "years": 3.2,
+        "CAGR %": 12.34,
+        "Vol %": 22.7,
+        "Sharpe": 0.63,
+        "t-stat": 1.12,
+        "MaxDD %": -26.36,
+        "Hit rate %": 55.2
+      },
+      "holdout_start": "2023-09-06"
+    },
+    "qt:top_sharpe-top3": {
+      "full": {
+        "years": 10.7,
+        "CAGR %": 8.1,
+        "Vol %": 22.52,
+        "Sharpe": 0.46,
+        "t-stat": 1.5,
+        "MaxDD %": -40.51,
+        "Hit rate %": 54.7
+      },
+      "holdout": {
+        "years": 3.2,
+        "CAGR %": 14.76,
+        "Vol %": 28.59,
+        "Sharpe": 0.62,
+        "t-stat": 1.12,
+        "MaxDD %": -30.79,
+        "Hit rate %": 54.9
+      },
+      "holdout_start": "2023-09-06"
+    },
+    "all:ew": {
+      "full": {
+        "years": 15.2,
+        "CAGR %": 5.03,
+        "Vol %": 9.21,
+        "Sharpe": 0.58,
+        "t-stat": 2.26,
+        "MaxDD %": -15.59,
+        "Hit rate %": 28.7
+      },
+      "holdout": {
+        "years": 4.6,
+        "CAGR %": 7.76,
+        "Vol %": 10.52,
+        "Sharpe": 0.76,
+        "t-stat": 1.63,
+        "MaxDD %": -14.16,
+        "Hit rate %": 26.5
+      },
+      "holdout_start": "2023-10-20"
+    },
+    "all:inv_vol": {
+      "full": {
+        "years": 15.2,
+        "CAGR %": 4.09,
+        "Vol %": 8.1,
+        "Sharpe": 0.54,
+        "t-stat": 2.09,
+        "MaxDD %": -18.61,
+        "Hit rate %": 39.3
+      },
+      "holdout": {
+        "years": 4.6,
+        "CAGR %": 7.06,
+        "Vol %": 8.7,
+        "Sharpe": 0.83,
+        "t-stat": 1.77,
+        "MaxDD %": -11.19,
+        "Hit rate %": 37.9
+      },
+      "holdout_start": "2023-10-20"
+    },
+    "all:top_sharpe-top3": {
+      "full": {
+        "years": 15.2,
+        "CAGR %": 3.7,
+        "Vol %": 12.6,
+        "Sharpe": 0.35,
+        "t-stat": 1.37,
+        "MaxDD %": -25.9,
+        "Hit rate %": 38.3
+      },
+      "holdout": {
+        "years": 4.6,
+        "CAGR %": 2.56,
+        "Vol %": 13.13,
+        "Sharpe": 0.26,
+        "t-stat": 0.55,
+        "MaxDD %": -22.39,
+        "Hit rate %": 36.1
+      },
+      "holdout_start": "2023-10-20"
+    },
+    "pair:mom12_1_voladj+volatility_targeting": {
+      "full": {
+        "years": 21.9,
+        "CAGR %": 9.27,
+        "Vol %": 13.91,
+        "Sharpe": 0.71,
+        "t-stat": 3.31,
+        "MaxDD %": -27.66,
+        "Hit rate %": 55.4
+      },
+      "holdout": {
+        "years": 6.6,
+        "CAGR %": 16.72,
+        "Vol %": 19.04,
+        "Sharpe": 0.91,
+        "t-stat": 2.33,
+        "MaxDD %": -21.31,
+        "Hit rate %": 55.4
+      },
+      "holdout_start": "2020-05-12"
+    },
+    "pair:mom12_1_voladj+repo-ew": {
+      "full": {
+        "years": 31.9,
+        "CAGR %": 4.36,
+        "Vol %": 9.15,
+        "Sharpe": 0.51,
+        "t-stat": 2.89,
+        "MaxDD %": -24.97,
+        "Hit rate %": 41.0
+      },
+      "holdout": {
+        "years": 9.6,
+        "CAGR %": 10.05,
+        "Vol %": 15.32,
+        "Sharpe": 0.7,
+        "t-stat": 2.17,
+        "MaxDD %": -24.97,
+        "Hit rate %": 56.1
+      },
+      "holdout_start": "2017-05-10"
+    },
+    "pair:mom12_1_voladj+risk_parity": {
+      "full": {
+        "years": 19.3,
+        "CAGR %": 7.55,
+        "Vol %": 10.65,
+        "Sharpe": 0.74,
+        "t-stat": 3.24,
+        "MaxDD %": -24.48,
+        "Hit rate %": 55.1
+      },
+      "holdout": {
+        "years": 5.8,
+        "CAGR %": 9.25,
+        "Vol %": 14.78,
+        "Sharpe": 0.67,
+        "t-stat": 1.62,
+        "MaxDD %": -19.87,
+        "Hit rate %": 54.2
+      },
+      "holdout_start": "2021-02-18"
+    },
+    "pair:mom12_1_voladj+low_volatility": {
+      "full": {
+        "years": 20.8,
+        "CAGR %": 9.66,
+        "Vol %": 12.88,
+        "Sharpe": 0.78,
+        "t-stat": 3.56,
+        "MaxDD %": -32.07,
+        "Hit rate %": 54.6
+      },
+      "holdout": {
+        "years": 6.2,
+        "CAGR %": 13.91,
+        "Vol %": 15.22,
+        "Sharpe": 0.93,
+        "t-stat": 2.33,
+        "MaxDD %": -16.24,
+        "Hit rate %": 53.8
+      },
+      "holdout_start": "2020-09-04"
+    },
+    "pair:mom12_1_voladj+gtaa_trend_filter": {
+      "full": {
+        "years": 19.1,
+        "CAGR %": 6.81,
+        "Vol %": 11.24,
+        "Sharpe": 0.64,
+        "t-stat": 2.81,
+        "MaxDD %": -23.07,
+        "Hit rate %": 55.1
+      },
+      "holdout": {
+        "years": 5.7,
+        "CAGR %": 9.69,
+        "Vol %": 15.2,
+        "Sharpe": 0.68,
+        "t-stat": 1.64,
+        "MaxDD %": -17.87,
+        "Hit rate %": 54.7
+      },
+      "holdout_start": "2021-03-17"
+    },
+    "pair:mom12_1_voladj+dual_momentum": {
+      "full": {
+        "years": 17.9,
+        "CAGR %": 8.63,
+        "Vol %": 15.45,
+        "Sharpe": 0.61,
+        "t-stat": 2.6,
+        "MaxDD %": -35.88,
+        "Hit rate %": 55.2
+      },
+      "holdout": {
+        "years": 5.4,
+        "CAGR %": 9.69,
+        "Vol %": 18.65,
+        "Sharpe": 0.59,
+        "t-stat": 1.37,
+        "MaxDD %": -21.94,
+        "Hit rate %": 53.9
+      },
+      "holdout_start": "2021-07-22"
+    },
+    "triple:mom12_1_voladj+volatility_targeting+risk_parity": {
+      "full": {
+        "years": 21.9,
+        "CAGR %": 9.82,
+        "Vol %": 12.0,
+        "Sharpe": 0.84,
+        "t-stat": 3.94,
+        "MaxDD %": -21.49,
+        "Hit rate %": 55.5
+      },
+      "holdout": {
+        "years": 6.6,
+        "CAGR %": 13.01,
+        "Vol %": 14.11,
+        "Sharpe": 0.94,
+        "t-stat": 2.4,
+        "MaxDD %": -19.02,
+        "Hit rate %": 55.3
+      },
+      "holdout_start": "2020-05-12"
+    }
+  },
+  "common_window_ranking": {
+    "start": "2016-02-01",
+    "rows": {
+      "betting_against_beta": {
+        "years": 10.8,
+        "CAGR %": -0.05,
+        "Vol %": 19.53,
+        "Sharpe": 0.1,
+        "t-stat": 0.31,
+        "MaxDD %": -37.06,
+        "Hit rate %": 49.9
+      },
+      "dual_momentum": {
+        "years": 10.8,
+        "CAGR %": 8.07,
+        "Vol %": 16.11,
+        "Sharpe": 0.56,
+        "t-stat": 1.85,
+        "MaxDD %": -33.72,
+        "Hit rate %": 54.1
+      },
+      "gtaa_trend_filter": {
+        "years": 10.8,
+        "CAGR %": 4.96,
+        "Vol %": 6.96,
+        "Sharpe": 0.73,
+        "t-stat": 2.4,
+        "MaxDD %": -9.37,
+        "Hit rate %": 54.7
+      },
+      "low_volatility": {
+        "years": 10.8,
+        "CAGR %": 10.21,
+        "Vol %": 14.1,
+        "Sharpe": 0.76,
+        "t-stat": 2.51,
+        "MaxDD %": -25.64,
+        "Hit rate %": 54.2
+      },
+      "momentum_cross_sectional": {
+        "years": 10.8,
+        "CAGR %": -4.82,
+        "Vol %": 23.67,
+        "Sharpe": -0.09,
+        "t-stat": -0.3,
+        "MaxDD %": -49.66,
+        "Hit rate %": 50.9
+      },
+      "pairs_trading": {
+        "years": 10.8,
+        "CAGR %": -2.62,
+        "Vol %": 6.64,
+        "Sharpe": -0.37,
+        "t-stat": -1.21,
+        "MaxDD %": -31.47,
+        "Hit rate %": 21.0
+      },
+      "risk_parity": {
+        "years": 10.8,
+        "CAGR %": 5.68,
+        "Vol %": 7.08,
+        "Sharpe": 0.82,
+        "t-stat": 2.69,
+        "MaxDD %": -17.98,
+        "Hit rate %": 54.2
+      },
+      "short_term_reversal": {
+        "years": 10.8,
+        "CAGR %": -19.35,
+        "Vol %": 23.52,
+        "Sharpe": -0.8,
+        "t-stat": -2.62,
+        "MaxDD %": -91.59,
+        "Hit rate %": 46.9
+      },
+      "time_series_momentum": {
+        "years": 10.8,
+        "CAGR %": 1.2,
+        "Vol %": 5.33,
+        "Sharpe": 0.25,
+        "t-stat": 0.83,
+        "MaxDD %": -13.98,
+        "Hit rate %": 54.0
+      },
+      "turn_of_month": {
+        "years": 10.8,
+        "CAGR %": 1.0,
+        "Vol %": 7.39,
+        "Sharpe": 0.17,
+        "t-stat": 0.57,
+        "MaxDD %": -13.72,
+        "Hit rate %": 10.4
+      },
+      "volatility_targeting": {
+        "years": 10.8,
+        "CAGR %": 13.37,
+        "Vol %": 14.99,
+        "Sharpe": 0.91,
+        "t-stat": 3.01,
+        "MaxDD %": -19.17,
+        "Hit rate %": 55.0
+      },
+      "mom12_1_top50": {
+        "years": 10.8,
+        "CAGR %": 15.74,
+        "Vol %": 28.9,
+        "Sharpe": 0.65,
+        "t-stat": 2.14,
+        "MaxDD %": -42.57,
+        "Hit rate %": 55.6
+      },
+      "mom12_1_decile": {
+        "years": 10.8,
+        "CAGR %": 11.76,
+        "Vol %": 20.55,
+        "Sharpe": 0.64,
+        "t-stat": 2.12,
+        "MaxDD %": -39.49,
+        "Hit rate %": 54.6
+      },
+      "mom6_1_top50": {
+        "years": 10.8,
+        "CAGR %": 12.53,
+        "Vol %": 27.22,
+        "Sharpe": 0.57,
+        "t-stat": 1.88,
+        "MaxDD %": -46.25,
+        "Hit rate %": 55.3
+      },
+      "mom3_1_top50": {
+        "years": 10.8,
+        "CAGR %": 11.45,
+        "Vol %": 24.82,
+        "Sharpe": 0.56,
+        "t-stat": 1.85,
+        "MaxDD %": -40.26,
+        "Hit rate %": 54.2
+      },
+      "mom12_1_voladj": {
+        "years": 10.8,
+        "CAGR %": 15.91,
+        "Vol %": 24.12,
+        "Sharpe": 0.73,
+        "t-stat": 2.41,
+        "MaxDD %": -38.22,
+        "Hit rate %": 55.8
+      },
+      "mom12_1_minvar": {
+        "years": 10.8,
+        "CAGR %": 14.49,
+        "Vol %": 24.29,
+        "Sharpe": 0.68,
+        "t-stat": 2.23,
+        "MaxDD %": -38.71,
+        "Hit rate %": 55.1
+      },
+      "mom12_1_mv": {
+        "years": 10.8,
+        "CAGR %": 17.39,
+        "Vol %": 28.12,
+        "Sharpe": 0.71,
+        "t-stat": 2.34,
+        "MaxDD %": -42.2,
+        "Hit rate %": 55.2
+      },
+      "mom12_1_ls": {
+        "years": 10.8,
+        "CAGR %": 3.03,
+        "Vol %": 12.89,
+        "Sharpe": 0.3,
+        "t-stat": 0.97,
+        "MaxDD %": -27.06,
+        "Hit rate %": 54.4
+      },
+      "rev1m_top50": {
+        "years": 10.8,
+        "CAGR %": 7.55,
+        "Vol %": 27.75,
+        "Sharpe": 0.4,
+        "t-stat": 1.32,
+        "MaxDD %": -53.64,
+        "Hit rate %": 52.3
+      },
+      "ew_universe": {
+        "years": 10.8,
+        "CAGR %": 12.09,
+        "Vol %": 19.43,
+        "Sharpe": 0.69,
+        "t-stat": 2.25,
+        "MaxDD %": -40.62,
+        "Hit rate %": 54.3
+      },
+      "mom12_1_voltarget": {
+        "years": 10.8,
+        "CAGR %": 12.68,
+        "Vol %": 24.6,
+        "Sharpe": 0.61,
+        "t-stat": 2.0,
+        "MaxDD %": -39.59,
+        "Hit rate %": 55.6
+      },
+      "mom12_1_kellygate": {
+        "years": 10.8,
+        "CAGR %": 12.28,
+        "Vol %": 26.9,
+        "Sharpe": 0.57,
+        "t-stat": 1.86,
+        "MaxDD %": -42.57,
+        "Hit rate %": 54.0
+      }
+    }
+  },
+  "correlation": {
+    "avg_within_repo": 0.19327782810413796,
+    "avg_within_qt": 0.7947993055907864,
+    "avg_cross": 0.3526082431556994,
+    "best_repo_diversifier_of_qt_best": "pairs_trading",
+    "corr_of_that_pair": -0.0038146482985374837
+  }
+}

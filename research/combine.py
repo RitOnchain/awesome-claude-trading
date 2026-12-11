@@ -12,6 +12,7 @@ Writes out/combinations.json and prints the tables.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -30,9 +31,9 @@ BENCH = ["SPY", "QQQ"]
 
 
 # ------------------------------------------------------------------ loading
-def load_streams():
+def load_streams(qt_file="returns/qt_momentum_returns.csv"):
     repo = pd.read_csv(HERE / "out" / "strategy_returns.csv", index_col=0, parse_dates=True)
-    qt = pd.read_csv(HERE / "returns" / "qt_momentum_returns.csv", index_col=0, parse_dates=True)
+    qt = pd.read_csv(HERE / qt_file, index_col=0, parse_dates=True)
     qt = qt.drop(columns=[c for c in BENCH if c in qt.columns])
     return repo.sort_index(), qt.sort_index()
 
@@ -99,7 +100,18 @@ HEADER = (f"{'strategy / blend':<42} {'CAGR%':>7} {'Vol%':>6} {'Sharp':>6} "
 
 
 def main() -> None:
-    repo, qt = load_streams()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--qt-file", default="returns/qt_momentum_returns.csv",
+                    help="momentum family return file, relative to research/")
+    ap.add_argument("--exclude", nargs="*", default=[], help="stream names to drop")
+    ap.add_argument("--tag", default="", help="suffix for the output json")
+    args = ap.parse_args()
+
+    repo, qt = load_streams(args.qt_file)
+    for frame in (repo, qt):
+        drop = [c for c in args.exclude if c in frame.columns]
+        if drop:
+            frame.drop(columns=drop, inplace=True)
     out: dict = {"inputs": {"repo": list(repo.columns), "qt": list(qt.columns)}}
     print(f"repo streams: {repo.shape}, {repo.index[0].date()} -> {repo.index[-1].date()}")
     print(f"qt streams:   {qt.shape}, {qt.index[0].date()} -> {qt.index[-1].date()}")
@@ -131,20 +143,21 @@ def main() -> None:
     for kind, k in (("ew", 0), ("inv_vol", 0), ("top_sharpe", 3)):
         blends[f"all:{kind}{'' if not k else '-top'+str(k)}"] = run_blend(cross, kind, k)
     best_qt = max(qt.columns, key=lambda c: singles[c]["full"].get("Sharpe", -9))
-    best_repo = max(repo.columns, key=lambda c: singles[c]["full"].get("Sharpe", -9))
+    repo_common = {c: stats(common[c].dropna()) for c in repo.columns}
+    best_repo = max(repo_common, key=lambda c: repo_common[c]["Sharpe"])
     repo_ew = repo.mean(axis=1, skipna=True)
     pairs = {
         f"pair:{best_qt}+{best_repo}": (qt[best_qt].add(repo[best_repo], fill_value=0) / 2).dropna(),
         f"pair:{best_qt}+repo-ew": (qt[best_qt].add(repo_ew, fill_value=0) / 2).dropna(),
     }
     # pair our best with each of the best repo books on the common window
-    repo_common = {c: stats(common[c].dropna()) for c in repo.columns}
     top_repo = sorted(repo_common, key=lambda c: repo_common[c]["Sharpe"], reverse=True)[:5]
     for name in top_repo:
         if name != best_repo:
             pairs[f"pair:{best_qt}+{name}"] = (qt[best_qt].add(repo[name], fill_value=0) / 2).dropna()
-    tri = pd.concat([qt[best_qt], repo["crypto_trend"], repo["volatility_targeting"]], axis=1).mean(axis=1).dropna()
-    pairs[f"triple:{best_qt}+crypto+voltarget"] = tri
+    t1, t2 = top_repo[:2]
+    pairs[f"triple:{best_qt}+{t1}+{t2}"] = pd.concat(
+        [qt[best_qt], repo[t1], repo[t2]], axis=1).mean(axis=1).dropna()
     blends.update(pairs)
     out["cross_window"] = {"start": str(start.date()), "n_streams": len(usable)}
 
@@ -185,9 +198,10 @@ def main() -> None:
         print(f"  {k}: {v}")
 
     (HERE / "out").mkdir(exist_ok=True)
-    with open(HERE / "out" / "combinations.json", "w") as f:
+    out_path = HERE / "out" / (f"combinations{('_' + args.tag) if args.tag else ''}.json")
+    with open(out_path, "w") as f:
         json.dump(out, f, indent=2)
-    print(f"\nsaved {HERE/'out'/'combinations.json'}")
+    print(f"\nsaved {out_path}")
 
 
 if __name__ == "__main__":
