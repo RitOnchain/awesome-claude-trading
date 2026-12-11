@@ -10,3 +10,6 @@ results/
 .ipynb_checkpoints/
 
 !assets/*.png
+
+# research run cache (Yahoo downloads, ~MB)
+research/build/
