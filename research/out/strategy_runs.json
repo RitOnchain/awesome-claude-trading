@@ -1,0 +1,91 @@
+[
+  {
+    "script": "betting_against_beta",
+    "name": "betting against beta",
+    "status": "ok",
+    "start": "2006-02-01",
+    "end": "2026-12-11"
+  },
+  {
+    "script": "crypto_trend",
+    "name": "crypto trend",
+    "status": "ok",
+    "start": "2017-02-20",
+    "end": "2026-12-11"
+  },
+  {
+    "script": "dual_momentum",
+    "name": "dual momentum",
+    "status": "ok",
+    "start": "2009-01-02",
+    "end": "2026-12-11"
+  },
+  {
+    "script": "gtaa_trend_filter",
+    "name": "GTAA 10-month filter",
+    "status": "ok",
+    "start": "2007-11-01",
+    "end": "2026-12-11"
+  },
+  {
+    "script": "low_volatility",
+    "name": "low volatility",
+    "status": "ok",
+    "start": "2006-02-01",
+    "end": "2026-12-11"
+  },
+  {
+    "script": "momentum_cross_sectional",
+    "name": "XS momentum 12-1",
+    "status": "ok",
+    "start": "2006-02-01",
+    "end": "2026-12-11"
+  },
+  {
+    "script": "overnight_vs_intraday",
+    "name": null,
+    "status": "ok"
+  },
+  {
+    "script": "pairs_trading",
+    "name": "pairs KO/PEP",
+    "status": "ok",
+    "start": "2011-02-04",
+    "end": "2026-12-11"
+  },
+  {
+    "script": "risk_parity",
+    "name": "inverse-vol risk parity",
+    "status": "ok",
+    "start": "2007-08-01",
+    "end": "2026-12-11"
+  },
+  {
+    "script": "short_term_reversal",
+    "name": "weekly reversal",
+    "status": "ok",
+    "start": "2012-01-17",
+    "end": "2026-12-11"
+  },
+  {
+    "script": "time_series_momentum",
+    "name": "time-series momentum",
+    "status": "ok",
+    "start": "2009-01-02",
+    "end": "2026-12-11"
+  },
+  {
+    "script": "turn_of_month",
+    "name": "turn of month",
+    "status": "ok",
+    "start": "1995-01-04",
+    "end": "2026-12-11"
+  },
+  {
+    "script": "volatility_targeting",
+    "name": "vol-targeted",
+    "status": "ok",
+    "start": "2005-01-06",
+    "end": "2026-12-11"
+  }
+]
