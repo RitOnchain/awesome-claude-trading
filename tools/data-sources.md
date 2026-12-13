@@ -49,6 +49,7 @@ Good research starts with data you understand. Free data is fine for learning; k
 | [DefiLlama](https://defillama.com/) | TVL, yields, fees, stablecoins; [skills for Claude](https://quants.md/skills/defillama-skills/) |
 | [Bitquery](https://quants.md/mcps/bitquery-mcp/) | On-chain trading analytics |
 | [0xArchive](https://quants.md/mcps/0xarchive-mcp/) | Historical Hyperliquid & Lighter order books, trades, funding |
+| [FTL by Holosol](https://ftl.holosol.xyz) | 37-DEX Solana LP firehose + 55 x402 v2 DeFi/Composer micro-APIs & hosted MCP (`xyz.holosol/ftl-composer`), zero API keys |
 
 See [on-chain data](../onchain/onchain-data.md) for what's worth measuring.
 
