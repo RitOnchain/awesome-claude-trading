@@ -43,6 +43,7 @@ A curated, opinionated list. Each entry gets one line on **when you'd use it**. 
 | [Jesse](https://github.com/jesse-ai/jesse) | Python | Clean research → live workflow for crypto strategies |
 | [Cryptofeed](https://github.com/bmoscon/cryptofeed) | Python | Normalised real-time websocket feeds from many exchanges |
 | [OctoBot](https://github.com/Drakkar-Software/OctoBot) | Python | Configurable bot with a web interface |
+| [Fera Terra](https://github.com/FeraTerra/mcp-server-feraterra) | C++ / Python | Local Price-Time FIFO order-book simulator and 19-tool Claude MCP for Polymarket and Hyperliquid queue, slippage and whale copy-lag audits |
 
 ## Indicators & technical analysis
 
