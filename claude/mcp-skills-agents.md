@@ -21,6 +21,7 @@ Claude Code gets superpowers from **MCP servers** (live data and broker connecti
 | [yahoo-finance-mcp](https://quants.md/mcps/yahoo-finance-mcp/) | Free Yahoo data: prices, statements, options, news | 🟢 |
 | [FRED MCP](https://quants.md/mcps/fred-mcp-server/) | 800k+ macro series for regime and rates research | 🟢 |
 | [SEC EDGAR MCP](https://quants.md/mcps/sec-edgar-mcp/) | Filings, XBRL financials, insider transactions | 🟢 |
+| [OpenPIT MCP](https://openpit.ridireresearch.com/) | 35-yr point-in-time SEC & global equity fundamentals, survivorship-free indices (SPX/RAY/NDX/DJI), 171 PIT macro series, 13F/short flows & ML Parquet (3-day trial / paid) | 🟢 |
 | [CoinGecko MCP](https://quants.md/mcps/coingecko-mcp/) | Keyless crypto prices and markets, the easiest crypto start | 🟢 |
 | [DexPaprika MCP](https://quants.md/mcps/dexpaprika-mcp/) | DEX trades, pools, tokens across 30+ chains, no key | 🟢 |
 | [Bitquery MCP](https://quants.md/mcps/bitquery-mcp/) | On-chain trading analytics incl. Hyperliquid & Polymarket flows | 🟢 |
@@ -50,6 +51,7 @@ Claude Code gets superpowers from **MCP servers** (live data and broker connecti
 | [position-sizing](https://quants.md/skills/position-sizing/) | Fixed-fractional, ATR, Kelly, vol targeting with hard limits | 🟢 |
 | [paper-trading-runbook](https://quants.md/skills/paper-trading-runbook/) | Backtest → paper account with kill switch and exit criteria | 🟢 |
 | [ML4T skills](https://quants.md/skills/ml4t-skills/) | Leakage-safe ML validation from the ML for Trading book | 🟢 |
+| [openpit-quant-skills](https://github.com/ridireresearch/openpit-quant-skills) | 12 MIT-licensed PIT quant research skills (AutoQuant, survivorship audit, ML Parquet, forensic shorts, macro regimes) | 🟢 |
 | [defillama-skills](https://quants.md/skills/defillama-skills/) | TVL, yields, fees and stablecoin data | 🟢 |
 | [pine-script-v6-skill](https://quants.md/skills/pine-script-v6-skill/) | Pine Script with built-in lookup and a compile loop | 🟢 |
 | [claude-trading-skills-india](https://quants.md/skills/claude-trading-skills-india/) | NSE/BSE analysis and F&O strategies | 🟢 |
