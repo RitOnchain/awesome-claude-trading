@@ -13,6 +13,7 @@ Good research starts with data you understand. Free data is fine for learning; k
 | [Massive (formerly Polygon)](https://quants.md/mcps/mcp-massive/) | Free tier / paid | Stocks, options, FX, crypto, news; official MCP |
 | [Financial Datasets](https://quants.md/mcps/financial-datasets-mcp-server/) | Paid | Prices, statements and filings shaped for AI agents |
 | [SEC EDGAR](https://www.sec.gov/edgar/search/) | Free | Official US filings; use [edgartools](https://github.com/dgunning/edgartools) or the [SEC EDGAR MCP](https://quants.md/mcps/sec-edgar-mcp/) |
+| [Unhidea](https://unhidea.com/en/mcp) | Free desks / Paid MCP | Institutional research commentary, multi-bank briefings, market flash, calendars, Congress trades & SPX options risk; remote read-only MCP v2.0 |
 | Broker APIs (Alpaca, IBKR, Zerodha…) | With account | Often the best free real-time data, see [brokers & APIs](brokers-and-apis.md) |
 | [Indian markets on quants.md](https://quants.md/brokers/zerodha/) | Free / account | NSE/BSE via Kite MCP and community servers |
 
