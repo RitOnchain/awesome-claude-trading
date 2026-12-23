@@ -15,6 +15,7 @@ Good research starts with data you understand. Free data is fine for learning; k
 | [SEC EDGAR](https://www.sec.gov/edgar/search/) | Free | Official US filings; use [edgartools](https://github.com/dgunning/edgartools) or the [SEC EDGAR MCP](https://quants.md/mcps/sec-edgar-mcp/) |
 | Broker APIs (Alpaca, IBKR, Zerodha…) | With account | Often the best free real-time data, see [brokers & APIs](brokers-and-apis.md) |
 | [Indian markets on quants.md](https://quants.md/brokers/zerodha/) | Free / account | NSE/BSE via Kite MCP and community servers |
+| [AI K-Stock Data (aikstockdata)](https://aikstockdata.com/en/api) | Free (no key) | South Korean equities (KOSPI, KOSDAQ, KONEX — 2,773 stocks): FSC settled closing prices, DART regulatory filings with receipt timestamps, and daily history via JSON/CSV plus a 12-tool remote MCP (`https://mcp.aikstockdata.com/mcp`); non-commercial with attribution |
 
 ## Factors & academic data
 
