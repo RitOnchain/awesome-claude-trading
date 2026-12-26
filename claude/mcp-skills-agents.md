@@ -26,6 +26,7 @@ Claude Code gets superpowers from **MCP servers** (live data and broker connecti
 | [Bitquery MCP](https://quants.md/mcps/bitquery-mcp/) | On-chain trading analytics incl. Hyperliquid & Polymarket flows | 🟢 |
 | [0xArchive MCP](https://quants.md/mcps/0xarchive-mcp/) | Historical Hyperliquid/Lighter order books, trades and funding | 🟢 |
 | [hedge-fund-tracker](https://quants.md/mcps/hedge-fund-tracker/) | 13F/13D filings with summaries | 🟢 |
+| [Analogues MCP](https://analogues.com/ai-connector/) | Free remote read-only US equities & options research (138 tickers: dealer gamma, max pain, market regime, 4 tools, no key) | 🟢 |
 
 ## 🏦 Brokers & venues (paper first!)
 
