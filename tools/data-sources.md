@@ -49,6 +49,7 @@ Good research starts with data you understand. Free data is fine for learning; k
 | [DefiLlama](https://defillama.com/) | TVL, yields, fees, stablecoins; [skills for Claude](https://quants.md/skills/defillama-skills/) |
 | [Bitquery](https://quants.md/mcps/bitquery-mcp/) | On-chain trading analytics |
 | [0xArchive](https://quants.md/mcps/0xarchive-mcp/) | Historical Hyperliquid & Lighter order books, trades, funding |
+| [Siebly TypeScript SDKs](https://siebly.io) | Open-source Node.js/TypeScript REST & WebSocket SDKs for [Hyperliquid](https://docs.siebly.com/hyperliquid/), Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken and HTX ([siebly.com](https://siebly.com)) |
 
 See [on-chain data](../onchain/onchain-data.md) for what's worth measuring.
 
