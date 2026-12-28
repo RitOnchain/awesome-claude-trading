@@ -21,6 +21,7 @@ Claude Code gets superpowers from **MCP servers** (live data and broker connecti
 | [yahoo-finance-mcp](https://quants.md/mcps/yahoo-finance-mcp/) | Free Yahoo data: prices, statements, options, news | 🟢 |
 | [FRED MCP](https://quants.md/mcps/fred-mcp-server/) | 800k+ macro series for regime and rates research | 🟢 |
 | [SEC EDGAR MCP](https://quants.md/mcps/sec-edgar-mcp/) | Filings, XBRL financials, insider transactions | 🟢 |
+| [FilingPulse MCP](https://filingpulse.neuramance.com/mcp) | Keyless live US SEC EDGAR 8-K/10-Q/10-K, FINRA Reg SHO daily short volume, and macro regime signals (Streamable HTTP MCP) | 🟢 |
 | [CoinGecko MCP](https://quants.md/mcps/coingecko-mcp/) | Keyless crypto prices and markets, the easiest crypto start | 🟢 |
 | [DexPaprika MCP](https://quants.md/mcps/dexpaprika-mcp/) | DEX trades, pools, tokens across 30+ chains, no key | 🟢 |
 | [Bitquery MCP](https://quants.md/mcps/bitquery-mcp/) | On-chain trading analytics incl. Hyperliquid & Polymarket flows | 🟢 |
