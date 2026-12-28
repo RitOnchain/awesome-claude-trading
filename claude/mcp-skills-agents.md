@@ -26,6 +26,8 @@ Claude Code gets superpowers from **MCP servers** (live data and broker connecti
 | [Bitquery MCP](https://quants.md/mcps/bitquery-mcp/) | On-chain trading analytics incl. Hyperliquid & Polymarket flows | 🟢 |
 | [0xArchive MCP](https://quants.md/mcps/0xarchive-mcp/) | Historical Hyperliquid/Lighter order books, trades and funding | 🟢 |
 | [hedge-fund-tracker](https://quants.md/mcps/hedge-fund-tracker/) | 13F/13D filings with summaries | 🟢 |
+| [hyperliquid-api-mcp](https://github.com/harbourlark/hyperliquid-api-mcp) | Keyless Hyperliquid perp & spot order books, funding, OI and vaults via `@siebly/hyperliquid-api` | 🟢 |
+| [crypto-exchange-mcp-server](https://github.com/harbourlark/crypto-exchange-mcp-server) | Keyless live market data across 10 exchanges (Hyperliquid, Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken, HTX) | 🟢 |
 
 ## 🏦 Brokers & venues (paper first!)
 
@@ -53,6 +55,7 @@ Claude Code gets superpowers from **MCP servers** (live data and broker connecti
 | [defillama-skills](https://quants.md/skills/defillama-skills/) | TVL, yields, fees and stablecoin data | 🟢 |
 | [pine-script-v6-skill](https://quants.md/skills/pine-script-v6-skill/) | Pine Script with built-in lookup and a compile loop | 🟢 |
 | [claude-trading-skills-india](https://quants.md/skills/claude-trading-skills-india/) | NSE/BSE analysis and F&O strategies | 🟢 |
+| [siebly-crypto-exchange-api](https://github.com/sieblyio/agent-skills) | Typed TypeScript SDK & WebSocket workflows for Hyperliquid and 9 major exchanges ([docs.siebly.com](https://docs.siebly.com/)) | 🟢 |
 | [All 59 skills →](https://quants.md/skills/) | | |
 
 ## 🕵️ Agents (specialist reviewers & desks)
