@@ -13,7 +13,7 @@ Good research starts with data you understand. Free data is fine for learning; k
 | [Massive (formerly Polygon)](https://quants.md/mcps/mcp-massive/) | Free tier / paid | Stocks, options, FX, crypto, news; official MCP |
 | [Financial Datasets](https://quants.md/mcps/financial-datasets-mcp-server/) | Paid | Prices, statements and filings shaped for AI agents |
 | [SEC EDGAR](https://www.sec.gov/edgar/search/) | Free | Official US filings; use [edgartools](https://github.com/dgunning/edgartools) or the [SEC EDGAR MCP](https://quants.md/mcps/sec-edgar-mcp/) |
-| [FilingPulse](https://filingpulse.neuramance.com/) | Free tier / paid | Keyless REST + Streamable HTTP MCP for live US SEC EDGAR 8-K/10-Q/10-K filings and FINRA Reg SHO daily short volume |
+| [FilingPulse](https://filingpulse.neuramance.com/) | $0 Free Tier + 7-Day Free Trial | Keyless REST + Streamable HTTP MCP for live US SEC EDGAR 8-K/10-Q/10-K filings and FINRA Reg SHO daily short volume |
 | Broker APIs (Alpaca, IBKR, Zerodha…) | With account | Often the best free real-time data, see [brokers & APIs](brokers-and-apis.md) |
 | [Indian markets on quants.md](https://quants.md/brokers/zerodha/) | Free / account | NSE/BSE via Kite MCP and community servers |
 
