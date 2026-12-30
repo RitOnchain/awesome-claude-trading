@@ -26,6 +26,7 @@ Claude Code gets superpowers from **MCP servers** (live data and broker connecti
 | [Bitquery MCP](https://quants.md/mcps/bitquery-mcp/) | On-chain trading analytics incl. Hyperliquid & Polymarket flows | 🟢 |
 | [0xArchive MCP](https://quants.md/mcps/0xarchive-mcp/) | Historical Hyperliquid/Lighter order books, trades and funding | 🟢 |
 | [hedge-fund-tracker](https://quants.md/mcps/hedge-fund-tracker/) | 13F/13D filings with summaries | 🟢 |
+| [marsedge-mcp](https://github.com/akgod/marsedge-mcp) | Keyless 1s perpetual Bid1/Ask1 spreads, 30d baselines, 8h funding carry APR & 45m trap checks across 15 CEX & Perp DEXs | 🟢 |
 
 ## 🏦 Brokers & venues (paper first!)
 
@@ -53,6 +54,7 @@ Claude Code gets superpowers from **MCP servers** (live data and broker connecti
 | [defillama-skills](https://quants.md/skills/defillama-skills/) | TVL, yields, fees and stablecoin data | 🟢 |
 | [pine-script-v6-skill](https://quants.md/skills/pine-script-v6-skill/) | Pine Script with built-in lookup and a compile loop | 🟢 |
 | [claude-trading-skills-india](https://quants.md/skills/claude-trading-skills-india/) | NSE/BSE analysis and F&O strategies | 🟢 |
+| [marsedge-perp-arbitrage](https://github.com/akgod/marsedge-mcp/tree/main/skills/marsedge-perp-arbitrage) | Audit cross-exchange perpetual spreads, 8h funding carry, 45m funding traps and 4-leg fee/slippage net PnL | 🟢 |
 | [All 59 skills →](https://quants.md/skills/) | | |
 
 ## 🕵️ Agents (specialist reviewers & desks)

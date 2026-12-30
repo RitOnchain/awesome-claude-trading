@@ -49,6 +49,7 @@ Good research starts with data you understand. Free data is fine for learning; k
 | [DefiLlama](https://defillama.com/) | TVL, yields, fees, stablecoins; [skills for Claude](https://quants.md/skills/defillama-skills/) |
 | [Bitquery](https://quants.md/mcps/bitquery-mcp/) | On-chain trading analytics |
 | [0xArchive](https://quants.md/mcps/0xarchive-mcp/) | Historical Hyperliquid & Lighter order books, trades, funding |
+| [MarsEdge MCP & OpenAPI](https://github.com/akgod/marsedge-mcp) | Keyless read-only 1s perpetual order-book spreads, 30d percentiles and 8h-normalized funding rates across 15 CEX & Perp DEXs |
 
 See [on-chain data](../onchain/onchain-data.md) for what's worth measuring.
 
