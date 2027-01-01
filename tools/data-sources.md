@@ -49,6 +49,7 @@ Good research starts with data you understand. Free data is fine for learning; k
 | [DefiLlama](https://defillama.com/) | TVL, yields, fees, stablecoins; [skills for Claude](https://quants.md/skills/defillama-skills/) |
 | [Bitquery](https://quants.md/mcps/bitquery-mcp/) | On-chain trading analytics |
 | [0xArchive](https://quants.md/mcps/0xarchive-mcp/) | Historical Hyperliquid & Lighter order books, trades, funding |
+| [NoctHost Exchange Latency](https://github.com/DanielChernov7/exchange-latency) | Open-source CSV dataset and live benchmarks of round-trip API latency from 21 cloud cities to Binance, Bybit, OKX, Coinbase, Kraken, and Hyperliquid ([web view](https://nocthost.com/exchange-latency)) |
 
 See [on-chain data](../onchain/onchain-data.md) for what's worth measuring.
 
