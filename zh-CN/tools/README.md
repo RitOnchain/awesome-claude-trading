@@ -90,6 +90,7 @@
 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | Python | 一个接口对接数十家数据提供商 |
 | [pandas-datareader](https://github.com/pydata/pandas-datareader) | Python | FRED、Fama–French 因子和其他远程数据源 |
 | [edgartools](https://github.com/dgunning/edgartools) | Python | SEC 申报、XBRL 基本面、13F、内部人交易 |
+| [edgar-xray](https://github.com/aw3703/edgar-xray) | Python | 零依赖 SEC EDGAR XBRL 财报、Form 4、FTD、反向 DCF 估值与法务会计排雷 CLI 及 Agent Skill |
 | [AKShare](https://github.com/akfamily/akshare) | Python | 庞大的免费数据目录，中国市场数据最强 |
 | [FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) | Python | 查找代码：30 多万个已分类的标的 |
 | [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | Python | 从原始财报透明地计算比率和模型 |

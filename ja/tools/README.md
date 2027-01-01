@@ -90,6 +90,7 @@
 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | Python | 1 つのインターフェースで数十のデータ提供元 |
 | [pandas-datareader](https://github.com/pydata/pandas-datareader) | Python | FRED、Fama–French ファクター、その他のリモートソース |
 | [edgartools](https://github.com/dgunning/edgartools) | Python | SEC 提出書類、XBRL ファンダメンタルズ、13F、インサイダー取引 |
+| [edgar-xray](https://github.com/aw3703/edgar-xray) | Python | 依存ゼロの SEC EDGAR XBRL 財務分析、Form 4、FTD、逆 DCF・フォレンジック会計 CLI および Agent Skill |
 | [AKShare](https://github.com/akfamily/akshare) | Python | 巨大な無料データカタログ。中国市場データに最も強い |
 | [FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) | Python | ティッカー探し：分類済みの 30 万以上の銘柄 |
 | [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | Python | 生の財務諸表から比率やモデルを透明に計算 |

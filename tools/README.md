@@ -85,6 +85,7 @@ A curated, opinionated list. Each entry gets one line on **when you'd use it**. 
 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | Python | One interface to dozens of data providers |
 | [pandas-datareader](https://github.com/pydata/pandas-datareader) | Python | FRED, Fama–French factors and other remote sources |
 | [edgartools](https://github.com/dgunning/edgartools) | Python | SEC filings, XBRL fundamentals, 13F, insider trades |
+| [edgar-xray](https://github.com/aw3703/edgar-xray) | Python | Zero-dependency SEC EDGAR XBRL filings, Form 4, FTD, reverse-DCF & forensic accounting CLI + Agent Skill |
 | [AKShare](https://github.com/akfamily/akshare) | Python | Huge free catalogue, strongest on Chinese markets |
 | [FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) | Python | Finding tickers: 300k+ symbols categorised |
 | [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | Python | Transparent ratios and models from raw statements |
